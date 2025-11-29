@@ -1,0 +1,17 @@
+pandas
+numpy
+scikit-learn
+fastapi
+uvicorn
+pydantic
+mlflow
+dvc
+pyyaml
+python-dotenv
+joblib
+pytest
+faker
+httpx
+httpx
+streamlit
+plotly

@@ -1,0 +1,17 @@
+stages:
+  generate_data:
+    cmd: mlop\Scripts\python.exe src/data/generate_natural_data.py
+    deps:
+      - src/data/generate_natural_data.py
+    outs:
+      - data/processed/Personal_Finance_Dataset_Natural.csv
+
+  train:
+    cmd: mlop\Scripts\python.exe src/models/train_natural.py
+    deps:
+      - src/models/train_natural.py
+      - data/processed/Personal_Finance_Dataset_Natural.csv
+      - configs/config.yaml
+    outs:
+      - models/model_natural.joblib
+      - models/label_encoder_natural.joblib

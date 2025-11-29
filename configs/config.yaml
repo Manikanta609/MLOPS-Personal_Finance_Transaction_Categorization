@@ -1,0 +1,35 @@
+paths:
+  data_raw: data/raw/transactions.csv
+  data_processed: data/processed/Personal_Finance_Dataset.csv
+  model_path: models/model.joblib
+  vectorizer_path: models/vectorizer.joblib
+  encoder_path: models/encoder.joblib
+  mlflow_tracking_uri: ./mlruns
+
+data:
+  num_samples: 2000
+  test_size: 0.2
+  random_state: 42
+  features:
+    text: "Transaction Description"
+    numerical: ["Amount"]
+    categorical: []
+  target: "Category"
+
+model:
+  type: logistic_regression
+  params:
+    C: 1.0
+    solver: liblinear
+
+categories:
+  - Food & Drink
+  - Shopping
+  - Utilities
+  - Travel
+  - Health & Fitness
+  - Entertainment
+  - Rent
+  - Salary
+  - Investment
+  - Other

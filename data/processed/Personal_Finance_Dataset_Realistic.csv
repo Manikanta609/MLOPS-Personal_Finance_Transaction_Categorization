@@ -1,0 +1,2001 @@
+Date,Transaction Description,Category,Amount,Type
+2021-10-16,Amazon - Books and supplies,Shopping,130.0,Expense
+2020-05-22,IKEA - Furniture,Shopping,299.34,Expense
+2020-02-02,Starbucks - Morning coffee,Food & Drink,124.0,Expense
+2021-09-08,Whole Foods - Organic produce,Food & Drink,360.85,Expense
+2021-12-19,Cryptocurrency - Crypto gains,Investment,2796.84,Income
+2020-10-11,Dunkin Donuts - Coffee and donuts,Food & Drink,352.09,Expense
+2020-12-14,Walgreens - Medications,Health & Fitness,287.59,Expense
+2020-12-10,Amazon - Household items,Shopping,57.39,Expense
+2020-12-18,ATM Withdrawal - Cash withdrawal,Other,367.57,Expense
+2021-07-03,Best Buy - Laptop,Shopping,280.5,Expense
+2021-10-05,ATM Withdrawal - Cash,Other,104.22,Expense
+2020-03-12,Chipotle - Tacos,Food & Drink,388.8,Expense
+2020-03-22,Lyft - Trip to downtown,Travel,292.41,Expense
+2021-10-12,Spotify - Premium plan,Entertainment,113.03,Expense
+2021-11-17,LabCorp - Medical tests,Health & Fitness,197.93,Expense
+2021-09-15,Phone Company - Monthly plan,Utilities,111.2,Expense
+2021-04-18,Landlord Payment - Rental fee,Rent,1625.79,Expense
+2020-08-12,Disney+ - Streaming subscription,Entertainment,76.42,Expense
+2020-02-02,Regal Cinemas - Film tickets,Entertainment,29.19,Expense
+2021-08-03,Spotify - Streaming,Entertainment,154.78,Expense
+2021-10-20,TechCorp Inc - Monthly salary,Salary,1558.52,Income
+2021-07-28,Bonds Interest - Investment earning,Investment,3338.34,Income
+2021-08-20,Landlord Payment - Rent payment,Rent,1996.79,Expense
+2020-05-21,Cryptocurrency - Crypto gains,Investment,4023.13,Income
+2020-04-22,Water Department - Utility payment,Utilities,155.54,Expense
+2020-03-06,Landlord Payment - Rental fee,Rent,1995.35,Expense
+2021-06-25,Dr Smith Clinic - Doctor visit,Health & Fitness,207.28,Expense
+2020-04-27,Bonds Interest - Investment earning,Investment,2360.7,Income
+2020-10-27,Property Management - Apartment rent,Rent,803.89,Expense
+2020-09-26,Mutual Fund - Returns,Investment,4650.51,Income
+2021-10-02,LabCorp - Medical tests,Health & Fitness,186.6,Expense
+2020-06-05,Disney+ - Streaming subscription,Entertainment,166.42,Expense
+2021-06-27,Whole Foods - Weekly shopping,Food & Drink,249.42,Expense
+2020-04-24,Disney+ - Entertainment service,Entertainment,79.44,Expense
+2020-09-03,Gift Card - Gift purchase,Other,368.63,Expense
+2020-03-11,Mutual Fund - Fund distribution,Investment,3639.0,Income
+2021-07-16,Gas Company - Monthly gas,Utilities,268.11,Expense
+2021-03-09,United Airlines - Air travel,Travel,325.48,Expense
+2021-11-18,Regal Cinemas - Theater,Entertainment,140.93,Expense
+2020-09-10,Lyft - Trip to downtown,Travel,40.61,Expense
+2021-07-21,United Airlines - Flight booking,Travel,89.57,Expense
+2021-10-08,McDonald's - Lunch meal,Food & Drink,453.66,Expense
+2020-12-04,Zara - Jeans and shirt,Shopping,146.45,Expense
+2021-05-12,Delta Airlines - International flight,Travel,258.14,Expense
+2021-04-29,Property Management - Monthly rent,Rent,916.32,Expense
+2021-03-17,Regal Cinemas - Film tickets,Entertainment,145.44,Expense
+2020-02-25,Amazon - Household items,Shopping,366.82,Expense
+2020-04-21,United Airlines - Flight booking,Travel,545.56,Expense
+2020-05-23,Property Management - Apartment rent,Rent,1355.15,Expense
+2020-03-18,XYZ Corporation - Wages,Salary,1202.35,Income
+2021-07-07,Starbucks - Morning coffee,Food & Drink,91.49,Expense
+2021-05-12,TechCorp Inc - Monthly salary,Salary,4609.77,Income
+2020-06-17,Property Management - Apartment rent,Rent,1118.24,Expense
+2021-04-10,24 Hour Fitness - Fitness center,Health & Fitness,287.62,Expense
+2021-07-23,TechCorp Inc - Salary deposit,Salary,2186.83,Income
+2020-02-29,Gift Card - Card reload,Other,163.67,Expense
+2020-02-21,Bank Fee - Banking fee,Other,460.5,Expense
+2021-06-27,Electric Company - Power bill,Utilities,70.03,Expense
+2020-07-09,Zara - Clothing,Shopping,340.85,Expense
+2020-08-28,Property Management - Housing payment,Rent,1095.46,Expense
+2021-08-31,Whole Foods - Groceries,Food & Drink,215.42,Expense
+2021-08-20,ATM Withdrawal - ATM,Other,110.09,Expense
+2020-11-17,Hilton Hotel - Weekend hotel,Travel,148.26,Expense
+2021-10-22,24 Hour Fitness - Gym fee,Health & Fitness,279.42,Expense
+2020-03-15,Pizza Hut - Large pizza,Food & Drink,45.9,Expense
+2020-08-06,Bonds Interest - Interest payment,Investment,4733.04,Income
+2020-03-11,Airbnb - Weekend getaway,Travel,174.59,Expense
+2021-07-10,Dr Smith Clinic - Check-up,Health & Fitness,163.39,Expense
+2021-11-14,Bonds Interest - Investment earning,Investment,1414.35,Income
+2020-05-17,CVS Pharmacy - Prescription,Health & Fitness,225.3,Expense
+2020-06-08,LA Fitness - Fitness subscription,Health & Fitness,71.08,Expense
+2020-12-17,Hilton Hotel - Business trip accommodation,Travel,498.76,Expense
+2020-02-22,IKEA - Bedroom furniture,Shopping,416.38,Expense
+2020-02-15,Subway - 6-inch sandwich,Food & Drink,322.19,Expense
+2020-09-25,Internet Provider - Monthly internet,Utilities,226.42,Expense
+2021-07-28,Starbucks - Coffee and pastry,Food & Drink,473.07,Expense
+2021-12-08,Phone Company - Mobile bill,Utilities,258.65,Expense
+2021-08-19,Mutual Fund - Investment income,Investment,1509.78,Income
+2020-11-11,Disney+ - Streaming subscription,Entertainment,270.69,Expense
+2020-08-03,Lyft - Trip to downtown,Travel,784.51,Expense
+2021-02-20,Charity Donation - Donation,Other,433.66,Expense
+2020-06-30,Property Management - Monthly rent,Rent,1683.88,Expense
+2020-12-06,Real Estate Co - Monthly housing,Rent,1772.9,Expense
+2020-09-30,Electric Company - Monthly electric bill,Utilities,268.04,Expense
+2021-04-26,United Airlines - Round trip ticket,Travel,362.67,Expense
+2020-08-21,Uber - City ride,Travel,410.5,Expense
+2020-10-12,H&M - Accessories,Shopping,182.06,Expense
+2021-06-05,Real Estate Co - Monthly housing,Rent,1197.38,Expense
+2020-01-29,Target - Clothing purchase,Shopping,294.49,Expense
+2020-09-28,Starbucks - Cappuccino,Food & Drink,179.39,Expense
+2020-11-17,Real Estate Co - Monthly housing,Rent,938.77,Expense
+2021-08-13,Hilton Hotel - Hotel stay,Travel,714.61,Expense
+2020-01-02,Mutual Fund - Investment income,Investment,2725.19,Income
+2021-11-11,Steam - Gaming purchase,Entertainment,202.38,Expense
+2020-05-07,Dr Smith Clinic - Medical consultation,Health & Fitness,203.4,Expense
+2020-11-30,Real Estate Co - Lease payment,Rent,1465.29,Expense
+2020-07-15,Real Estate Co - Lease payment,Rent,1612.78,Expense
+2020-06-27,ATM Withdrawal - ATM,Other,278.49,Expense
+2020-01-01,LA Fitness - Gym membership,Health & Fitness,134.67,Expense
+2021-08-16,ATM Withdrawal - ATM,Other,226.48,Expense
+2021-11-22,Chevron - Fill up tank,Travel,186.3,Expense
+2020-03-27,Dr Smith Clinic - Check-up,Health & Fitness,193.55,Expense
+2020-12-09,H&M - Shoes,Shopping,339.67,Expense
+2020-08-18,Delta Airlines - Flight ticket,Travel,65.29,Expense
+2021-05-01,Gift Card - Present,Other,213.08,Expense
+2021-10-06,Charity Donation - Contribution,Other,351.21,Expense
+2021-05-21,Property Management - Monthly rent,Rent,1587.27,Expense
+2020-01-06,H&M - Fashion purchase,Shopping,117.23,Expense
+2021-12-13,Cryptocurrency - Crypto gains,Investment,3229.62,Income
+2020-05-04,TechCorp Inc - Monthly salary,Salary,3670.31,Income
+2021-07-26,ATM Withdrawal - ATM,Other,310.2,Expense
+2021-05-31,Real Estate Co - Lease payment,Rent,1876.65,Expense
+2021-05-01,ABC Company - Payroll,Salary,4359.45,Income
+2020-10-10,Cryptocurrency - Trading profit,Investment,1956.98,Income
+2021-03-26,IKEA - Kitchen items,Shopping,124.9,Expense
+2020-12-09,Steam - Video game,Entertainment,50.13,Expense
+2020-08-24,Real Estate Co - Rent,Rent,1647.7,Expense
+2020-03-06,Landlord Payment - Monthly lease,Rent,1451.13,Expense
+2021-03-01,McDonald's - Burger and fries,Food & Drink,200.84,Expense
+2021-08-21,Dunkin Donuts - Morning coffee,Food & Drink,196.39,Expense
+2020-01-07,AMC Theaters - Cinema,Entertainment,257.5,Expense
+2021-03-05,Mutual Fund - Investment income,Investment,1877.69,Income
+2021-03-22,TechCorp Inc - Monthly salary,Salary,2344.52,Income
+2021-11-26,Real Estate Co - Rent,Rent,1808.61,Expense
+2020-05-10,Gift Card - Present,Other,300.03,Expense
+2021-11-09,Starbucks - Cappuccino,Food & Drink,76.49,Expense
+2021-04-17,Electric Company - Monthly electric bill,Utilities,144.78,Expense
+2020-08-04,ABC Company - Monthly income,Salary,4044.92,Income
+2021-01-23,24 Hour Fitness - Gym fee,Health & Fitness,252.12,Expense
+2021-04-26,Chipotle - Burrito bowl,Food & Drink,499.95,Expense
+2020-12-24,Lyft - Evening ride,Travel,59.45,Expense
+2020-02-01,United Airlines - Flight booking,Travel,628.91,Expense
+2020-09-01,Internet Provider - Monthly internet,Utilities,78.6,Expense
+2020-08-11,XYZ Corporation - Bi-weekly pay,Salary,4067.59,Income
+2020-06-20,Gift Card - Gift purchase,Other,482.71,Expense
+2020-04-20,Gift Card - Present,Other,292.14,Expense
+2021-01-19,Real Estate Co - Rent,Rent,891.2,Expense
+2021-12-08,Lyft - Evening ride,Travel,777.03,Expense
+2021-12-01,Gift Card - Card reload,Other,393.49,Expense
+2020-12-21,Cryptocurrency - Trading profit,Investment,2482.28,Income
+2021-06-02,Netflix - Streaming service,Entertainment,248.48,Expense
+2020-04-18,Landlord Payment - Rental fee,Rent,1869.89,Expense
+2021-04-15,Internet Provider - Internet bill,Utilities,233.45,Expense
+2021-10-28,Dr Smith Clinic - Check-up,Health & Fitness,234.65,Expense
+2021-04-21,Real Estate Co - Monthly housing,Rent,1122.07,Expense
+2020-09-08,Target - Electronics,Shopping,129.49,Expense
+2021-04-20,Bank Fee - Monthly fee,Other,24.06,Expense
+2020-11-28,Internet Provider - Internet bill,Utilities,138.71,Expense
+2020-09-21,AMC Theaters - Film screening,Entertainment,213.34,Expense
+2020-10-09,Stock Dividend - Investment return,Investment,4792.25,Income
+2020-03-28,Shell Gas - Car gas,Travel,564.07,Expense
+2020-09-03,XYZ Corporation - Income,Salary,2963.29,Income
+2020-01-18,Target - Clothing purchase,Shopping,208.16,Expense
+2020-09-06,LabCorp - Medical tests,Health & Fitness,117.02,Expense
+2021-07-20,Bonds Interest - Bond yield,Investment,4986.53,Income
+2021-07-17,AMC Theaters - Film screening,Entertainment,141.59,Expense
+2020-11-09,Walgreens - Medications,Health & Fitness,219.17,Expense
+2020-11-19,IKEA - Home decor,Shopping,103.86,Expense
+2021-05-10,LabCorp - Medical tests,Health & Fitness,293.22,Expense
+2021-06-21,ATM Withdrawal - Cash withdrawal,Other,417.99,Expense
+2020-10-30,Airbnb - Vacation rental,Travel,316.22,Expense
+2021-12-26,Mutual Fund - Investment income,Investment,1182.06,Income
+2020-02-25,Bonds Interest - Investment earning,Investment,4776.36,Income
+2021-10-15,TechCorp Inc - Salary deposit,Salary,3296.26,Income
+2021-04-25,ABC Company - Monthly income,Salary,1737.45,Income
+2020-02-22,24 Hour Fitness - Workout membership,Health & Fitness,248.41,Expense
+2021-02-14,TechCorp Inc - Paycheck,Salary,3517.78,Income
+2020-02-24,Water Department - Utility payment,Utilities,287.28,Expense
+2020-03-28,Lyft - Evening ride,Travel,769.15,Expense
+2021-09-12,Charity Donation - Contribution,Other,196.39,Expense
+2021-03-29,Dr Smith Clinic - Medical consultation,Health & Fitness,98.56,Expense
+2021-09-27,Whole Foods - Groceries,Food & Drink,474.32,Expense
+2020-07-31,Hilton Hotel - Business trip accommodation,Travel,99.56,Expense
+2020-09-02,Phone Company - Mobile bill,Utilities,89.13,Expense
+2021-02-22,XYZ Corporation - Income,Salary,2879.65,Income
+2020-02-03,Hilton Hotel - Business trip accommodation,Travel,297.06,Expense
+2021-04-09,IKEA - Home decor,Shopping,462.72,Expense
+2021-10-02,Charity Donation - Charitable giving,Other,66.24,Expense
+2020-08-18,Gas Company - Gas bill,Utilities,67.85,Expense
+2020-06-18,Dr Smith Clinic - Check-up,Health & Fitness,249.03,Expense
+2020-10-22,TechCorp Inc - Monthly salary,Salary,3754.71,Income
+2021-12-17,Landlord Payment - Rental fee,Rent,1447.98,Expense
+2021-03-24,Zara - Clothing,Shopping,445.82,Expense
+2020-11-26,ATM Withdrawal - Cash withdrawal,Other,54.75,Expense
+2021-11-21,Gift Card - Card reload,Other,412.5,Expense
+2021-08-13,Dunkin Donuts - Coffee and donuts,Food & Drink,240.55,Expense
+2021-10-29,ABC Company - Payroll,Salary,4987.78,Income
+2021-03-22,TechCorp Inc - Monthly salary,Salary,2391.84,Income
+2020-12-07,PlayStation - Game purchase,Entertainment,258.74,Expense
+2020-12-03,Real Estate Co - Lease payment,Rent,1145.86,Expense
+2021-02-14,Stock Dividend - Stock earnings,Investment,1352.24,Income
+2020-09-15,Netflix - Streaming service,Entertainment,260.82,Expense
+2020-01-02,Cryptocurrency - Digital asset sale,Investment,1216.82,Income
+2021-06-14,Steam - Gaming purchase,Entertainment,191.37,Expense
+2020-02-22,Hilton Hotel - Business trip accommodation,Travel,148.39,Expense
+2020-10-21,XYZ Corporation - Bi-weekly pay,Salary,1485.7,Income
+2021-10-07,Charity Donation - Contribution,Other,87.61,Expense
+2021-07-18,Whole Foods - Fresh vegetables,Food & Drink,55.67,Expense
+2020-04-26,TechCorp Inc - Paycheck,Salary,4328.57,Income
+2021-05-25,Dr Smith Clinic - Check-up,Health & Fitness,89.29,Expense
+2021-05-09,TechCorp Inc - Monthly salary,Salary,3205.06,Income
+2021-01-27,Delta Airlines - Flight ticket,Travel,290.72,Expense
+2021-02-28,Disney+ - Entertainment service,Entertainment,247.96,Expense
+2020-10-16,Dr Smith Clinic - Check-up,Health & Fitness,299.68,Expense
+2021-05-16,Internet Provider - Monthly internet,Utilities,171.09,Expense
+2020-12-06,Cryptocurrency - Digital asset sale,Investment,4731.41,Income
+2020-07-12,Shell Gas - Gas fill-up,Travel,858.89,Expense
+2021-02-24,Subway - Daily special,Food & Drink,355.56,Expense
+2021-01-25,Real Estate Co - Monthly housing,Rent,1976.98,Expense
+2021-05-22,McDonald's - Happy meal,Food & Drink,436.15,Expense
+2021-03-26,Zara - Fashion items,Shopping,17.52,Expense
+2020-05-27,Real Estate Co - Rent,Rent,889.79,Expense
+2020-09-28,Steam - Game download,Entertainment,125.27,Expense
+2020-03-23,Disney+ - Entertainment service,Entertainment,286.7,Expense
+2021-10-03,XYZ Corporation - Wages,Salary,3469.84,Income
+2020-08-28,Walgreens - Prescription refill,Health & Fitness,36.21,Expense
+2020-04-10,Best Buy - Headphones,Shopping,350.06,Expense
+2020-01-30,Subway - Footlong sub,Food & Drink,153.75,Expense
+2021-01-18,Property Management - Monthly rent,Rent,1437.4,Expense
+2021-08-02,Water Department - Water bill,Utilities,69.74,Expense
+2021-01-26,Charity Donation - Charitable giving,Other,457.29,Expense
+2020-05-26,Chevron - Fill up tank,Travel,268.9,Expense
+2020-09-18,Dunkin Donuts - Breakfast sandwich,Food & Drink,451.59,Expense
+2021-11-24,Mutual Fund - Fund distribution,Investment,2766.92,Income
+2020-12-19,ATM Withdrawal - Cash,Other,481.39,Expense
+2021-12-07,24 Hour Fitness - Gym fee,Health & Fitness,67.77,Expense
+2021-01-28,TechCorp Inc - Salary deposit,Salary,2525.46,Income
+2021-01-02,ATM Withdrawal - Cash,Other,154.66,Expense
+2021-11-05,Landlord Payment - Rent payment,Rent,1479.11,Expense
+2021-12-03,Whole Foods - Fresh vegetables,Food & Drink,418.09,Expense
+2020-10-20,Airbnb - Vacation rental,Travel,643.89,Expense
+2021-09-27,LabCorp - Medical tests,Health & Fitness,232.57,Expense
+2021-11-28,Electric Company - Power bill,Utilities,211.59,Expense
+2020-11-12,TechCorp Inc - Paycheck,Salary,2459.44,Income
+2020-05-14,Target - Weekly shopping,Shopping,376.27,Expense
+2020-06-28,Delta Airlines - Domestic flight,Travel,540.24,Expense
+2020-10-06,Gas Company - Natural gas charge,Utilities,291.85,Expense
+2020-10-29,Disney+ - Streaming subscription,Entertainment,145.82,Expense
+2020-03-18,Water Department - Utility payment,Utilities,231.05,Expense
+2021-02-10,Bonds Interest - Interest payment,Investment,4162.73,Income
+2020-01-15,Dr Smith Clinic - Doctor visit,Health & Fitness,141.89,Expense
+2021-11-19,Dr Smith Clinic - Medical consultation,Health & Fitness,248.5,Expense
+2021-01-15,IKEA - Home decor,Shopping,241.02,Expense
+2021-09-26,Bonds Interest - Investment earning,Investment,1885.47,Income
+2020-03-05,XYZ Corporation - Bi-weekly pay,Salary,3596.96,Income
+2020-04-29,Electric Company - Electricity bill,Utilities,126.09,Expense
+2021-05-19,Amazon - Electronics,Shopping,444.76,Expense
+2020-05-18,Landlord Payment - Monthly lease,Rent,1604.58,Expense
+2021-12-14,Cryptocurrency - Trading profit,Investment,3969.08,Income
+2020-06-07,Real Estate Co - Rent,Rent,1800.43,Expense
+2021-09-22,Landlord Payment - Rent payment,Rent,1628.34,Expense
+2020-08-10,ABC Company - Payroll,Salary,4421.8,Income
+2020-04-11,Steam - Game download,Entertainment,114.02,Expense
+2021-02-11,Walgreens - Medications,Health & Fitness,285.21,Expense
+2021-04-10,IKEA - Home decor,Shopping,324.44,Expense
+2021-09-03,Starbucks - Latte and sandwich,Food & Drink,129.35,Expense
+2020-05-08,Charity Donation - Donation,Other,416.61,Expense
+2021-07-21,United Airlines - Flight booking,Travel,341.99,Expense
+2020-05-31,Gift Card - Present,Other,430.62,Expense
+2020-05-28,Phone Company - Phone service,Utilities,249.63,Expense
+2020-04-22,McDonald's - Lunch meal,Food & Drink,185.54,Expense
+2020-08-31,ATM Withdrawal - Cash withdrawal,Other,95.38,Expense
+2020-02-23,Internet Provider - Monthly internet,Utilities,78.41,Expense
+2020-03-06,ABC Company - Monthly income,Salary,3052.95,Income
+2020-04-21,XYZ Corporation - Wages,Salary,4781.66,Income
+2020-02-14,Bonds Interest - Bond yield,Investment,3573.36,Income
+2020-02-01,Pizza Hut - Pasta meal,Food & Drink,218.87,Expense
+2020-04-20,XYZ Corporation - Bi-weekly pay,Salary,1293.96,Income
+2020-03-23,Steam - Video game,Entertainment,29.05,Expense
+2020-10-08,ATM Withdrawal - ATM,Other,497.37,Expense
+2021-06-27,24 Hour Fitness - Fitness center,Health & Fitness,185.57,Expense
+2020-04-11,H&M - Shoes,Shopping,220.73,Expense
+2020-08-21,Landlord Payment - Monthly lease,Rent,1278.48,Expense
+2020-04-07,Regal Cinemas - Film tickets,Entertainment,202.88,Expense
+2021-01-18,Internet Provider - Internet bill,Utilities,72.81,Expense
+2020-03-28,Best Buy - Laptop,Shopping,374.85,Expense
+2021-01-16,Phone Company - Mobile bill,Utilities,196.62,Expense
+2021-07-29,Bonds Interest - Investment earning,Investment,1488.93,Income
+2020-12-28,Real Estate Co - Rent,Rent,1962.08,Expense
+2021-09-06,LA Fitness - Gym membership,Health & Fitness,177.6,Expense
+2020-08-05,Internet Provider - Internet bill,Utilities,261.82,Expense
+2020-12-24,Bonds Interest - Interest payment,Investment,4050.42,Income
+2021-08-10,Shell Gas - Gasoline,Travel,616.82,Expense
+2021-11-04,CVS Pharmacy - Medicine,Health & Fitness,89.25,Expense
+2020-11-12,AMC Theaters - Movie tickets,Entertainment,62.61,Expense
+2020-05-26,Bank Fee - Service charge,Other,79.52,Expense
+2021-10-10,Starbucks - Morning coffee,Food & Drink,194.34,Expense
+2021-04-09,Spotify - Premium plan,Entertainment,100.37,Expense
+2020-11-28,Gift Card - Gift purchase,Other,86.23,Expense
+2021-09-24,Chipotle - Burrito bowl,Food & Drink,143.33,Expense
+2021-11-08,Landlord Payment - Rental fee,Rent,1330.45,Expense
+2020-10-06,Lyft - Trip to downtown,Travel,441.32,Expense
+2020-10-17,Bank Fee - Banking fee,Other,336.89,Expense
+2020-02-16,Shell Gas - Gasoline,Travel,27.53,Expense
+2020-11-04,Delta Airlines - Domestic flight,Travel,303.66,Expense
+2020-05-02,Pizza Hut - Pasta meal,Food & Drink,96.09,Expense
+2021-01-24,Mutual Fund - Returns,Investment,3234.89,Income
+2021-11-15,Netflix - Streaming service,Entertainment,259.91,Expense
+2020-02-13,Property Management - Apartment rent,Rent,1905.39,Expense
+2020-11-16,Bank Fee - Banking fee,Other,208.17,Expense
+2021-10-17,Landlord Payment - Rent payment,Rent,1286.04,Expense
+2020-11-28,Phone Company - Phone service,Utilities,258.01,Expense
+2021-01-05,Best Buy - Laptop,Shopping,129.23,Expense
+2021-08-26,Real Estate Co - Rent,Rent,1274.92,Expense
+2020-11-13,Spotify - Premium plan,Entertainment,235.94,Expense
+2020-03-19,Stock Dividend - Investment return,Investment,3039.81,Income
+2020-12-23,PlayStation - Gaming subscription,Entertainment,246.36,Expense
+2020-08-29,Walmart - General shopping,Shopping,106.66,Expense
+2021-09-08,Electric Company - Electricity bill,Utilities,287.82,Expense
+2021-10-05,ABC Company - Salary credit,Salary,4039.51,Income
+2021-04-04,ATM Withdrawal - Cash,Other,164.91,Expense
+2021-03-26,Best Buy - Gaming console,Shopping,319.38,Expense
+2020-10-08,Gift Card - Present,Other,258.6,Expense
+2020-11-13,ABC Company - Payroll,Salary,1227.56,Income
+2020-10-20,IKEA - Furniture,Shopping,311.35,Expense
+2021-06-03,Landlord Payment - Rental fee,Rent,1465.18,Expense
+2020-02-12,XYZ Corporation - Income,Salary,1752.96,Income
+2021-09-11,XYZ Corporation - Wages,Salary,4830.89,Income
+2021-04-06,H&M - Accessories,Shopping,491.37,Expense
+2020-03-27,Mutual Fund - Fund distribution,Investment,1990.97,Income
+2021-03-24,XYZ Corporation - Income,Salary,3439.22,Income
+2021-01-07,AMC Theaters - Cinema,Entertainment,128.54,Expense
+2020-12-12,Gift Card - Card reload,Other,327.18,Expense
+2020-03-08,Netflix - Entertainment,Entertainment,206.73,Expense
+2020-10-17,LabCorp - Medical tests,Health & Fitness,289.68,Expense
+2021-09-09,Gas Company - Gas bill,Utilities,195.68,Expense
+2020-05-24,AMC Theaters - Film screening,Entertainment,212.56,Expense
+2021-02-05,Phone Company - Monthly plan,Utilities,284.5,Expense
+2020-11-13,Cryptocurrency - Trading profit,Investment,4166.65,Income
+2020-05-10,Stock Dividend - Investment return,Investment,3681.82,Income
+2021-06-04,Netflix - Streaming service,Entertainment,99.57,Expense
+2020-08-07,Disney+ - Entertainment service,Entertainment,65.68,Expense
+2020-05-20,Electric Company - Monthly electric bill,Utilities,261.11,Expense
+2020-04-13,Stock Dividend - Investment return,Investment,2347.06,Income
+2021-09-24,Phone Company - Phone service,Utilities,88.56,Expense
+2020-07-04,Charity Donation - Contribution,Other,224.46,Expense
+2021-02-24,PlayStation - Gaming subscription,Entertainment,78.88,Expense
+2021-03-30,ATM Withdrawal - Cash,Other,394.06,Expense
+2020-08-27,Mutual Fund - Investment income,Investment,4862.39,Income
+2021-04-25,Airbnb - Short-term rental,Travel,948.19,Expense
+2021-03-27,ABC Company - Monthly income,Salary,3011.63,Income
+2021-03-04,Water Department - Utility payment,Utilities,84.6,Expense
+2020-09-13,Chipotle - Lunch special,Food & Drink,438.32,Expense
+2021-07-21,IKEA - Furniture,Shopping,149.68,Expense
+2020-06-13,24 Hour Fitness - Fitness center,Health & Fitness,52.73,Expense
+2021-03-23,Walmart - Grocery shopping,Shopping,443.47,Expense
+2020-01-28,Property Management - Apartment rent,Rent,1402.41,Expense
+2020-08-29,Property Management - Apartment rent,Rent,1069.45,Expense
+2020-11-22,H&M - Accessories,Shopping,397.78,Expense
+2020-05-20,Subway - Daily special,Food & Drink,351.08,Expense
+2020-05-22,ABC Company - Salary credit,Salary,1021.0,Income
+2020-03-22,Subway - 6-inch sandwich,Food & Drink,419.13,Expense
+2021-07-15,Bank Fee - Service charge,Other,390.32,Expense
+2020-08-31,CVS Pharmacy - Prescription,Health & Fitness,79.15,Expense
+2021-10-16,Bank Fee - Service charge,Other,64.32,Expense
+2021-05-26,Gift Card - Card reload,Other,262.53,Expense
+2020-09-04,Gas Company - Natural gas charge,Utilities,50.39,Expense
+2020-12-27,Shell Gas - Gas fill-up,Travel,671.08,Expense
+2020-03-28,Bonds Interest - Interest payment,Investment,4813.61,Income
+2021-07-11,Stock Dividend - Stock earnings,Investment,4493.33,Income
+2020-02-14,Landlord Payment - Monthly lease,Rent,1696.78,Expense
+2020-12-31,Target - Clothing purchase,Shopping,369.14,Expense
+2021-10-05,H&M - Accessories,Shopping,75.37,Expense
+2020-12-26,Bonds Interest - Investment earning,Investment,1700.36,Income
+2021-12-02,XYZ Corporation - Bi-weekly pay,Salary,3526.94,Income
+2020-05-18,IKEA - Bedroom furniture,Shopping,28.12,Expense
+2020-07-25,Dunkin Donuts - Coffee and donuts,Food & Drink,444.04,Expense
+2020-11-19,Dr Smith Clinic - Medical consultation,Health & Fitness,296.85,Expense
+2021-07-10,ABC Company - Payroll,Salary,4013.16,Income
+2020-07-14,LA Fitness - Gym membership,Health & Fitness,261.08,Expense
+2020-12-05,CVS Pharmacy - Healthcare items,Health & Fitness,136.72,Expense
+2021-02-13,ABC Company - Monthly income,Salary,4894.89,Income
+2021-05-23,ABC Company - Salary credit,Salary,2066.88,Income
+2020-03-25,Property Management - Apartment rent,Rent,1522.94,Expense
+2020-07-03,Bonds Interest - Bond yield,Investment,1410.39,Income
+2020-12-01,LA Fitness - Monthly gym fee,Health & Fitness,184.76,Expense
+2021-03-12,Internet Provider - Broadband service,Utilities,161.78,Expense
+2020-12-27,Bank Fee - Monthly fee,Other,323.34,Expense
+2020-02-28,IKEA - Bedroom furniture,Shopping,188.02,Expense
+2021-11-26,Electric Company - Electricity bill,Utilities,262.17,Expense
+2021-11-25,TechCorp Inc - Salary deposit,Salary,1268.93,Income
+2021-10-22,AMC Theaters - Cinema,Entertainment,285.35,Expense
+2020-02-03,Charity Donation - Contribution,Other,230.46,Expense
+2021-01-14,Regal Cinemas - Movie night,Entertainment,176.44,Expense
+2021-06-26,Regal Cinemas - Film tickets,Entertainment,198.37,Expense
+2020-09-12,Amazon - Electronics,Shopping,254.53,Expense
+2021-01-31,Stock Dividend - Stock earnings,Investment,4099.86,Income
+2021-12-21,TechCorp Inc - Paycheck,Salary,2142.31,Income
+2021-05-17,Lyft - Ride share,Travel,855.77,Expense
+2021-04-07,Internet Provider - Internet bill,Utilities,252.63,Expense
+2020-11-23,PlayStation - Game purchase,Entertainment,169.5,Expense
+2020-10-24,Walgreens - Prescription refill,Health & Fitness,215.77,Expense
+2021-12-18,Gas Company - Monthly gas,Utilities,106.06,Expense
+2020-07-24,Water Department - Monthly water charge,Utilities,56.57,Expense
+2021-07-21,ATM Withdrawal - ATM,Other,403.79,Expense
+2021-07-18,Phone Company - Mobile bill,Utilities,66.44,Expense
+2021-02-11,XYZ Corporation - Bi-weekly pay,Salary,4076.66,Income
+2021-08-11,Walmart - General shopping,Shopping,324.75,Expense
+2021-04-05,XYZ Corporation - Income,Salary,2378.06,Income
+2021-07-18,Charity Donation - Donation,Other,221.98,Expense
+2020-02-26,Zara - Jeans and shirt,Shopping,159.02,Expense
+2020-06-14,PlayStation - Game purchase,Entertainment,110.35,Expense
+2021-06-15,CVS Pharmacy - Healthcare items,Health & Fitness,66.93,Expense
+2021-07-18,Walgreens - Prescription refill,Health & Fitness,97.82,Expense
+2021-06-30,Zara - Jeans and shirt,Shopping,299.99,Expense
+2021-08-17,Water Department - Utility payment,Utilities,206.12,Expense
+2021-09-11,Disney+ - Streaming subscription,Entertainment,249.32,Expense
+2020-01-30,Amazon - Books and supplies,Shopping,329.05,Expense
+2021-08-08,Real Estate Co - Monthly housing,Rent,836.34,Expense
+2021-10-04,Bonds Interest - Investment earning,Investment,4826.6,Income
+2021-05-09,Shell Gas - Fuel,Travel,464.47,Expense
+2021-12-06,McDonald's - Burger and fries,Food & Drink,213.65,Expense
+2021-04-20,Airbnb - Short-term rental,Travel,160.8,Expense
+2020-11-22,Regal Cinemas - Movie night,Entertainment,230.59,Expense
+2021-06-11,Stock Dividend - Stock earnings,Investment,1966.95,Income
+2020-05-05,24 Hour Fitness - Workout membership,Health & Fitness,50.85,Expense
+2020-02-21,24 Hour Fitness - Fitness center,Health & Fitness,131.26,Expense
+2020-06-12,Steam - Game download,Entertainment,100.69,Expense
+2020-06-12,XYZ Corporation - Bi-weekly pay,Salary,2995.04,Income
+2020-11-11,TechCorp Inc - Salary deposit,Salary,4780.93,Income
+2021-06-01,TechCorp Inc - Salary deposit,Salary,3333.38,Income
+2020-02-19,Subway - Daily special,Food & Drink,302.78,Expense
+2021-10-31,ABC Company - Salary credit,Salary,1032.71,Income
+2020-04-20,Property Management - Apartment rent,Rent,1673.01,Expense
+2021-02-16,Netflix - Streaming service,Entertainment,24.84,Expense
+2021-07-29,Airbnb - Short-term rental,Travel,302.83,Expense
+2021-01-30,Cryptocurrency - Trading profit,Investment,2118.88,Income
+2021-09-30,Gift Card - Gift purchase,Other,487.79,Expense
+2021-02-07,Disney+ - Entertainment service,Entertainment,171.77,Expense
+2021-01-09,Water Department - Utility payment,Utilities,177.28,Expense
+2021-05-27,Starbucks - Coffee and pastry,Food & Drink,77.15,Expense
+2020-12-07,XYZ Corporation - Bi-weekly pay,Salary,1595.76,Income
+2021-06-11,Gas Company - Monthly gas,Utilities,129.63,Expense
+2021-02-06,ATM Withdrawal - Cash,Other,174.82,Expense
+2021-06-05,Cryptocurrency - Trading profit,Investment,3251.7,Income
+2021-05-01,Subway - Salad bowl,Food & Drink,340.17,Expense
+2021-03-02,ATM Withdrawal - Cash,Other,437.33,Expense
+2021-10-06,Whole Foods - Fresh vegetables,Food & Drink,140.11,Expense
+2021-11-02,Charity Donation - Contribution,Other,35.16,Expense
+2021-05-06,Phone Company - Monthly plan,Utilities,230.3,Expense
+2021-01-24,Water Department - Water bill,Utilities,193.14,Expense
+2021-12-18,Walmart - Household items,Shopping,226.11,Expense
+2021-03-04,Internet Provider - Monthly internet,Utilities,100.97,Expense
+2021-05-28,Bank Fee - Banking fee,Other,366.43,Expense
+2021-12-23,Phone Company - Mobile bill,Utilities,190.22,Expense
+2021-11-09,XYZ Corporation - Bi-weekly pay,Salary,2255.01,Income
+2020-06-26,XYZ Corporation - Bi-weekly pay,Salary,3185.09,Income
+2021-11-23,Dr Smith Clinic - Medical consultation,Health & Fitness,65.76,Expense
+2020-09-09,Dr Smith Clinic - Medical consultation,Health & Fitness,75.21,Expense
+2020-10-31,LabCorp - Lab tests,Health & Fitness,210.17,Expense
+2021-05-15,Regal Cinemas - Film tickets,Entertainment,172.54,Expense
+2020-10-07,CVS Pharmacy - Pharmacy purchase,Health & Fitness,269.77,Expense
+2021-02-08,Disney+ - Streaming subscription,Entertainment,94.23,Expense
+2020-10-21,Target - Electronics,Shopping,331.43,Expense
+2021-05-05,United Airlines - Air travel,Travel,285.71,Expense
+2021-07-29,Walgreens - Medications,Health & Fitness,188.55,Expense
+2021-08-23,United Airlines - Flight booking,Travel,676.44,Expense
+2021-06-27,United Airlines - Flight booking,Travel,118.19,Expense
+2020-12-04,TechCorp Inc - Paycheck,Salary,4083.06,Income
+2020-01-06,Mutual Fund - Investment income,Investment,3611.57,Income
+2021-05-02,XYZ Corporation - Wages,Salary,4023.64,Income
+2020-10-21,AMC Theaters - Film screening,Entertainment,27.16,Expense
+2020-04-01,Charity Donation - Contribution,Other,371.96,Expense
+2020-02-08,Internet Provider - Internet bill,Utilities,283.48,Expense
+2020-02-07,Landlord Payment - Rent payment,Rent,1923.93,Expense
+2020-10-23,Starbucks - Latte and sandwich,Food & Drink,288.3,Expense
+2020-04-19,AMC Theaters - Cinema,Entertainment,296.84,Expense
+2021-07-10,Cryptocurrency - Crypto gains,Investment,4404.24,Income
+2021-04-24,Walgreens - Medications,Health & Fitness,105.9,Expense
+2021-04-14,LabCorp - Lab tests,Health & Fitness,14.08,Expense
+2020-12-11,Dr Smith Clinic - Check-up,Health & Fitness,229.61,Expense
+2020-06-28,Bank Fee - Monthly fee,Other,262.49,Expense
+2020-03-29,Real Estate Co - Rent,Rent,1021.74,Expense
+2020-05-23,ABC Company - Payroll,Salary,1027.32,Income
+2021-01-27,Chevron - Gas station,Travel,954.95,Expense
+2020-11-05,Gift Card - Present,Other,330.3,Expense
+2021-12-10,Uber - Ride to airport,Travel,476.09,Expense
+2020-06-12,Real Estate Co - Monthly housing,Rent,1907.73,Expense
+2021-12-21,LabCorp - Lab tests,Health & Fitness,195.23,Expense
+2020-10-29,Steam - Video game,Entertainment,73.55,Expense
+2020-05-16,TechCorp Inc - Monthly salary,Salary,3990.94,Income
+2021-09-12,Regal Cinemas - Theater,Entertainment,169.28,Expense
+2021-04-27,Mutual Fund - Fund distribution,Investment,3721.37,Income
+2021-09-02,Zara - Fashion items,Shopping,268.8,Expense
+2021-01-05,Zara - Clothing,Shopping,40.26,Expense
+2021-07-14,Mutual Fund - Returns,Investment,3146.64,Income
+2020-06-17,Disney+ - Entertainment service,Entertainment,43.71,Expense
+2020-07-29,Bank Fee - Service charge,Other,450.46,Expense
+2021-04-01,Pizza Hut - Medium pizza delivery,Food & Drink,261.49,Expense
+2021-04-12,Gift Card - Card reload,Other,236.57,Expense
+2020-11-11,Pizza Hut - Wings and pizza,Food & Drink,410.06,Expense
+2020-08-11,Gift Card - Gift purchase,Other,217.61,Expense
+2021-12-18,Zara - Clothing,Shopping,467.95,Expense
+2020-03-11,TechCorp Inc - Monthly salary,Salary,2635.47,Income
+2020-05-18,Landlord Payment - Monthly lease,Rent,1338.24,Expense
+2021-01-21,Property Management - Housing payment,Rent,1956.97,Expense
+2021-07-06,Gas Company - Gas bill,Utilities,94.62,Expense
+2021-07-04,Real Estate Co - Rent,Rent,1673.43,Expense
+2020-08-16,Dunkin Donuts - Coffee and donuts,Food & Drink,489.46,Expense
+2021-04-19,Cryptocurrency - Trading profit,Investment,2517.11,Income
+2020-08-23,Chevron - Gas station,Travel,172.02,Expense
+2020-07-12,Amazon - Household items,Shopping,311.31,Expense
+2020-01-17,United Airlines - Flight booking,Travel,118.88,Expense
+2020-02-04,XYZ Corporation - Income,Salary,3813.15,Income
+2020-02-19,Uber - Cab service,Travel,450.18,Expense
+2021-07-06,Uber - City ride,Travel,513.82,Expense
+2020-10-23,Airbnb - Short-term rental,Travel,605.96,Expense
+2021-11-19,Spotify - Premium plan,Entertainment,264.11,Expense
+2021-11-07,Mutual Fund - Investment income,Investment,2202.0,Income
+2020-03-03,Mutual Fund - Returns,Investment,3715.0,Income
+2021-07-23,TechCorp Inc - Monthly salary,Salary,4766.35,Income
+2021-11-18,Real Estate Co - Lease payment,Rent,1635.57,Expense
+2021-02-22,Gas Company - Natural gas charge,Utilities,95.97,Expense
+2021-07-04,TechCorp Inc - Salary deposit,Salary,2202.95,Income
+2021-12-25,Internet Provider - Internet bill,Utilities,190.6,Expense
+2021-03-02,Mutual Fund - Investment income,Investment,1971.43,Income
+2020-07-27,PlayStation - Game purchase,Entertainment,277.45,Expense
+2021-01-14,Zara - Jeans and shirt,Shopping,35.25,Expense
+2021-01-21,Gift Card - Gift purchase,Other,102.2,Expense
+2021-08-24,Mutual Fund - Investment income,Investment,1835.56,Income
+2020-12-06,CVS Pharmacy - Medicine,Health & Fitness,281.78,Expense
+2020-04-30,TechCorp Inc - Paycheck,Salary,3417.61,Income
+2020-07-28,Property Management - Housing payment,Rent,1185.94,Expense
+2020-10-16,Landlord Payment - Rental fee,Rent,1578.47,Expense
+2020-11-11,LA Fitness - Fitness subscription,Health & Fitness,266.02,Expense
+2021-04-22,H&M - Fashion purchase,Shopping,383.2,Expense
+2020-11-23,Airbnb - Weekend getaway,Travel,425.65,Expense
+2021-07-30,Delta Airlines - Flight ticket,Travel,275.56,Expense
+2021-08-21,Bank Fee - Monthly fee,Other,84.68,Expense
+2020-12-03,Shell Gas - Gas fill-up,Travel,509.32,Expense
+2021-11-01,AMC Theaters - Cinema,Entertainment,290.29,Expense
+2021-10-19,ABC Company - Payroll,Salary,3931.09,Income
+2020-12-26,Water Department - Utility payment,Utilities,186.64,Expense
+2020-07-07,Stock Dividend - Investment return,Investment,1135.3,Income
+2020-03-17,Dunkin Donuts - Coffee and donuts,Food & Drink,212.07,Expense
+2021-10-07,Lyft - Evening ride,Travel,168.01,Expense
+2020-08-11,Cryptocurrency - Digital asset sale,Investment,1241.8,Income
+2021-10-15,Bank Fee - Banking fee,Other,249.05,Expense
+2020-01-07,Cryptocurrency - Crypto gains,Investment,1066.9,Income
+2020-10-08,Bonds Interest - Interest payment,Investment,3008.86,Income
+2021-12-15,Property Management - Monthly rent,Rent,1901.66,Expense
+2021-06-20,Water Department - Water bill,Utilities,204.95,Expense
+2020-09-15,AMC Theaters - Cinema,Entertainment,32.92,Expense
+2021-02-19,XYZ Corporation - Wages,Salary,4960.93,Income
+2020-08-19,LabCorp - Lab tests,Health & Fitness,199.58,Expense
+2021-10-27,Starbucks - Cappuccino,Food & Drink,195.84,Expense
+2021-07-19,TechCorp Inc - Paycheck,Salary,1037.8,Income
+2020-06-24,Best Buy - Gaming console,Shopping,326.0,Expense
+2020-12-05,Gift Card - Card reload,Other,460.38,Expense
+2020-08-23,Chevron - Gas station,Travel,65.63,Expense
+2020-03-17,Dr Smith Clinic - Check-up,Health & Fitness,200.85,Expense
+2020-07-02,Netflix - Monthly subscription,Entertainment,180.24,Expense
+2021-12-30,Property Management - Apartment rent,Rent,994.94,Expense
+2020-09-03,Bank Fee - Banking fee,Other,449.3,Expense
+2020-12-05,Real Estate Co - Rent,Rent,1748.6,Expense
+2021-12-06,Zara - Winter jacket,Shopping,36.31,Expense
+2021-03-23,Lyft - Trip to downtown,Travel,613.07,Expense
+2021-09-20,Bank Fee - Monthly fee,Other,24.52,Expense
+2020-10-06,ABC Company - Payroll,Salary,2423.24,Income
+2021-01-19,Property Management - Housing payment,Rent,1503.05,Expense
+2021-01-24,H&M - Accessories,Shopping,401.05,Expense
+2021-12-31,Amazon - Books and supplies,Shopping,85.57,Expense
+2021-12-29,Internet Provider - Broadband service,Utilities,140.18,Expense
+2020-04-03,Subway - Daily special,Food & Drink,186.36,Expense
+2020-10-03,Walmart - Household items,Shopping,101.82,Expense
+2021-04-04,Cryptocurrency - Crypto gains,Investment,1105.05,Income
+2020-12-28,Stock Dividend - Investment return,Investment,3392.18,Income
+2020-11-28,Property Management - Apartment rent,Rent,1296.57,Expense
+2020-03-27,Mutual Fund - Returns,Investment,3084.42,Income
+2021-12-02,Property Management - Monthly rent,Rent,1122.7,Expense
+2020-10-01,TechCorp Inc - Salary deposit,Salary,1668.83,Income
+2020-10-09,Landlord Payment - Monthly lease,Rent,1739.2,Expense
+2021-01-04,Walgreens - Prescription refill,Health & Fitness,191.26,Expense
+2021-08-31,Charity Donation - Charitable giving,Other,62.42,Expense
+2020-11-07,Pizza Hut - Wings and pizza,Food & Drink,422.39,Expense
+2021-01-24,Regal Cinemas - Film tickets,Entertainment,134.88,Expense
+2021-10-28,Charity Donation - Charitable giving,Other,167.13,Expense
+2021-12-12,Chevron - Gas station,Travel,194.08,Expense
+2021-02-11,AMC Theaters - Film screening,Entertainment,211.54,Expense
+2021-05-17,Charity Donation - Charitable giving,Other,194.27,Expense
+2021-02-06,Netflix - Entertainment,Entertainment,67.94,Expense
+2021-07-12,Phone Company - Mobile bill,Utilities,288.25,Expense
+2021-04-17,Chevron - Gas station,Travel,834.66,Expense
+2020-03-11,Real Estate Co - Lease payment,Rent,967.01,Expense
+2020-11-06,Hilton Hotel - Business trip accommodation,Travel,171.06,Expense
+2021-03-09,Property Management - Apartment rent,Rent,1988.84,Expense
+2021-05-05,Bank Fee - Banking fee,Other,258.24,Expense
+2021-12-09,Real Estate Co - Rent,Rent,1748.87,Expense
+2021-01-03,Stock Dividend - Dividend payment,Investment,4075.82,Income
+2021-11-04,Spotify - Streaming,Entertainment,187.68,Expense
+2021-07-30,Landlord Payment - Monthly lease,Rent,927.13,Expense
+2020-04-10,Walgreens - Prescription refill,Health & Fitness,226.59,Expense
+2021-07-25,Charity Donation - Charitable giving,Other,193.32,Expense
+2021-04-19,Charity Donation - Charitable giving,Other,498.87,Expense
+2021-05-09,Target - Electronics,Shopping,461.07,Expense
+2020-03-28,H&M - Shoes,Shopping,180.68,Expense
+2020-12-17,TechCorp Inc - Paycheck,Salary,2931.7,Income
+2021-05-02,Best Buy - Gaming console,Shopping,166.27,Expense
+2020-11-03,Dunkin Donuts - Morning coffee,Food & Drink,66.39,Expense
+2020-12-17,IKEA - Home decor,Shopping,465.66,Expense
+2020-09-06,Mutual Fund - Returns,Investment,1640.54,Income
+2021-07-27,Landlord Payment - Rent payment,Rent,1757.31,Expense
+2021-10-06,Water Department - Utility payment,Utilities,214.33,Expense
+2021-02-09,Chipotle - Tacos,Food & Drink,230.29,Expense
+2021-03-15,Property Management - Housing payment,Rent,1057.76,Expense
+2020-10-12,Zara - Clothing,Shopping,401.76,Expense
+2021-07-03,Gas Company - Natural gas charge,Utilities,99.27,Expense
+2020-04-26,LabCorp - Blood work,Health & Fitness,163.04,Expense
+2021-10-16,Steam - Gaming purchase,Entertainment,187.28,Expense
+2021-08-24,Target - Weekly shopping,Shopping,424.3,Expense
+2021-09-24,Gas Company - Monthly gas,Utilities,197.54,Expense
+2021-11-19,Gas Company - Gas bill,Utilities,109.64,Expense
+2020-04-29,Gas Company - Monthly gas,Utilities,85.34,Expense
+2021-02-01,Real Estate Co - Rent,Rent,1489.77,Expense
+2021-03-09,Internet Provider - Monthly internet,Utilities,184.34,Expense
+2021-10-22,Phone Company - Mobile bill,Utilities,172.41,Expense
+2020-05-23,Gas Company - Natural gas charge,Utilities,204.85,Expense
+2021-01-02,Pizza Hut - Medium pizza delivery,Food & Drink,105.61,Expense
+2021-01-28,Cryptocurrency - Digital asset sale,Investment,3738.79,Income
+2021-03-01,ABC Company - Payroll,Salary,1330.68,Income
+2020-02-01,Hilton Hotel - Hotel stay,Travel,289.36,Expense
+2021-07-04,Walgreens - Health products,Health & Fitness,174.04,Expense
+2021-05-22,Stock Dividend - Investment return,Investment,1456.83,Income
+2021-07-10,Steam - Video game,Entertainment,230.4,Expense
+2021-03-27,Mutual Fund - Investment income,Investment,1409.67,Income
+2021-10-31,Hilton Hotel - Hotel stay,Travel,460.74,Expense
+2020-12-22,Best Buy - Laptop,Shopping,390.06,Expense
+2020-08-30,Airbnb - Short-term rental,Travel,618.06,Expense
+2021-03-14,Phone Company - Mobile bill,Utilities,246.21,Expense
+2020-07-30,Whole Foods - Weekly shopping,Food & Drink,270.82,Expense
+2021-09-03,Mutual Fund - Investment income,Investment,4916.0,Income
+2020-10-26,Dr Smith Clinic - Medical consultation,Health & Fitness,286.2,Expense
+2021-06-10,Walmart - Grocery shopping,Shopping,460.2,Expense
+2020-10-10,Water Department - Water bill,Utilities,86.56,Expense
+2020-11-25,Shell Gas - Car gas,Travel,159.33,Expense
+2021-10-09,LabCorp - Blood work,Health & Fitness,118.8,Expense
+2020-03-18,Best Buy - Electronics purchase,Shopping,350.4,Expense
+2021-01-12,ABC Company - Monthly income,Salary,3327.82,Income
+2020-04-05,XYZ Corporation - Income,Salary,3789.16,Income
+2020-03-05,Cryptocurrency - Crypto gains,Investment,4872.51,Income
+2020-08-04,ABC Company - Monthly income,Salary,4313.37,Income
+2020-12-11,Mutual Fund - Returns,Investment,4409.69,Income
+2020-12-17,Starbucks - Coffee and pastry,Food & Drink,316.83,Expense
+2021-04-15,Starbucks - Morning coffee,Food & Drink,226.23,Expense
+2020-01-01,Property Management - Housing payment,Rent,1891.29,Expense
+2021-10-27,Walgreens - Health products,Health & Fitness,37.07,Expense
+2021-01-04,CVS Pharmacy - Healthcare items,Health & Fitness,202.71,Expense
+2021-10-26,Electric Company - Monthly electric bill,Utilities,206.4,Expense
+2021-12-17,Shell Gas - Gasoline,Travel,709.62,Expense
+2020-01-02,Chevron - Fuel purchase,Travel,150.05,Expense
+2020-08-19,Cryptocurrency - Crypto gains,Investment,1032.25,Income
+2020-12-17,H&M - Fashion purchase,Shopping,350.08,Expense
+2021-05-04,Walmart - Grocery shopping,Shopping,53.77,Expense
+2020-04-14,Target - Weekly shopping,Shopping,441.68,Expense
+2020-05-20,Property Management - Housing payment,Rent,1991.53,Expense
+2020-05-26,Zara - Clothing,Shopping,309.06,Expense
+2020-06-17,ABC Company - Salary credit,Salary,1852.22,Income
+2020-06-04,Real Estate Co - Monthly housing,Rent,1330.86,Expense
+2020-08-10,Amazon - Electronics,Shopping,378.7,Expense
+2021-08-26,Landlord Payment - Monthly lease,Rent,1177.4,Expense
+2020-05-23,Hilton Hotel - Business trip accommodation,Travel,102.56,Expense
+2021-07-20,ATM Withdrawal - Cash,Other,23.14,Expense
+2021-11-05,Walgreens - Prescription refill,Health & Fitness,186.01,Expense
+2020-07-12,Landlord Payment - Rental fee,Rent,865.48,Expense
+2020-09-02,ABC Company - Payroll,Salary,1964.33,Income
+2021-10-15,Gift Card - Card reload,Other,445.48,Expense
+2020-01-13,AMC Theaters - Movie tickets,Entertainment,122.18,Expense
+2021-08-05,Landlord Payment - Rental fee,Rent,1619.53,Expense
+2021-04-27,Amazon - Online purchase,Shopping,16.76,Expense
+2020-08-08,Starbucks - Cappuccino,Food & Drink,258.24,Expense
+2021-10-05,Cryptocurrency - Digital asset sale,Investment,3807.24,Income
+2020-03-25,Mutual Fund - Investment income,Investment,1334.39,Income
+2020-03-21,Mutual Fund - Fund distribution,Investment,3145.56,Income
+2021-02-04,Gift Card - Present,Other,352.35,Expense
+2020-09-01,McDonald's - Lunch meal,Food & Drink,463.07,Expense
+2020-04-28,XYZ Corporation - Income,Salary,1220.11,Income
+2021-11-13,Electric Company - Electricity bill,Utilities,226.98,Expense
+2021-12-19,McDonald's - Burger and fries,Food & Drink,476.98,Expense
+2021-06-19,Bonds Interest - Interest payment,Investment,2487.48,Income
+2020-10-02,H&M - Clothing,Shopping,174.16,Expense
+2021-03-15,Dr Smith Clinic - Doctor visit,Health & Fitness,86.26,Expense
+2021-08-13,Best Buy - Gaming console,Shopping,260.28,Expense
+2020-02-26,XYZ Corporation - Wages,Salary,2470.75,Income
+2020-09-18,Zara - Clothing,Shopping,121.92,Expense
+2021-06-05,Starbucks - Coffee and pastry,Food & Drink,129.83,Expense
+2021-04-28,Regal Cinemas - Movie night,Entertainment,61.9,Expense
+2020-02-06,Cryptocurrency - Crypto gains,Investment,2287.21,Income
+2021-03-02,AMC Theaters - Movie tickets,Entertainment,175.75,Expense
+2020-05-02,Stock Dividend - Dividend payment,Investment,1892.74,Income
+2021-06-12,Pizza Hut - Large pizza,Food & Drink,439.73,Expense
+2020-10-16,LA Fitness - Gym membership,Health & Fitness,170.4,Expense
+2020-01-09,Spotify - Premium plan,Entertainment,173.5,Expense
+2020-11-07,Charity Donation - Charitable giving,Other,190.45,Expense
+2021-05-20,United Airlines - Flight booking,Travel,26.25,Expense
+2021-02-23,McDonald's - Happy meal,Food & Drink,321.61,Expense
+2021-12-11,Subway - Footlong sub,Food & Drink,381.88,Expense
+2021-01-20,CVS Pharmacy - Medicine,Health & Fitness,163.65,Expense
+2020-08-31,Landlord Payment - Rent payment,Rent,1967.07,Expense
+2020-05-25,CVS Pharmacy - Prescription,Health & Fitness,277.17,Expense
+2021-06-16,Real Estate Co - Lease payment,Rent,1350.15,Expense
+2020-03-27,Gift Card - Card reload,Other,75.42,Expense
+2021-02-07,Zara - Clothing,Shopping,223.14,Expense
+2020-05-13,Hilton Hotel - Weekend hotel,Travel,853.9,Expense
+2021-02-06,AMC Theaters - Cinema,Entertainment,88.87,Expense
+2020-03-17,Delta Airlines - Flight ticket,Travel,172.3,Expense
+2020-06-17,ABC Company - Monthly income,Salary,2626.05,Income
+2021-07-02,Disney+ - Streaming subscription,Entertainment,141.06,Expense
+2021-04-19,CVS Pharmacy - Prescription,Health & Fitness,55.71,Expense
+2021-12-03,LabCorp - Medical tests,Health & Fitness,184.96,Expense
+2020-08-08,Spotify - Music subscription,Entertainment,216.24,Expense
+2020-12-30,Real Estate Co - Rent,Rent,1612.62,Expense
+2020-09-23,Electric Company - Monthly electric bill,Utilities,263.65,Expense
+2021-07-23,Mutual Fund - Fund distribution,Investment,2848.17,Income
+2020-05-23,Amazon - Online purchase,Shopping,416.88,Expense
+2020-08-15,Water Department - Monthly water charge,Utilities,143.06,Expense
+2021-10-07,Zara - Winter jacket,Shopping,459.54,Expense
+2020-03-17,Starbucks - Morning coffee,Food & Drink,452.22,Expense
+2021-03-30,Electric Company - Monthly electric bill,Utilities,80.63,Expense
+2021-04-17,McDonald's - Burger and fries,Food & Drink,412.63,Expense
+2021-02-08,TechCorp Inc - Monthly salary,Salary,3732.85,Income
+2020-06-25,Spotify - Music subscription,Entertainment,89.74,Expense
+2021-04-01,Electric Company - Power bill,Utilities,204.79,Expense
+2020-09-08,24 Hour Fitness - Gym fee,Health & Fitness,266.01,Expense
+2021-05-05,Starbucks - Latte and sandwich,Food & Drink,197.68,Expense
+2021-03-05,United Airlines - Air travel,Travel,994.21,Expense
+2021-07-10,Pizza Hut - Wings and pizza,Food & Drink,245.05,Expense
+2021-05-11,Steam - Game download,Entertainment,103.27,Expense
+2020-10-03,Electric Company - Monthly electric bill,Utilities,199.28,Expense
+2020-01-31,CVS Pharmacy - Pharmacy purchase,Health & Fitness,163.54,Expense
+2021-08-21,Delta Airlines - Flight ticket,Travel,262.9,Expense
+2020-09-03,Dr Smith Clinic - Check-up,Health & Fitness,26.21,Expense
+2020-08-12,Bank Fee - Monthly fee,Other,468.25,Expense
+2020-06-26,Water Department - Utility payment,Utilities,129.5,Expense
+2021-12-15,Steam - Video game,Entertainment,214.0,Expense
+2020-12-26,Charity Donation - Contribution,Other,474.7,Expense
+2021-05-19,Bonds Interest - Interest payment,Investment,2961.75,Income
+2020-04-02,McDonald's - Breakfast combo,Food & Drink,19.76,Expense
+2021-05-04,Subway - 6-inch sandwich,Food & Drink,405.16,Expense
+2020-12-14,Gas Company - Gas bill,Utilities,55.48,Expense
+2021-08-23,Electric Company - Power bill,Utilities,265.17,Expense
+2020-03-15,PlayStation - Gaming subscription,Entertainment,124.72,Expense
+2020-04-13,AMC Theaters - Cinema,Entertainment,49.57,Expense
+2020-06-10,Real Estate Co - Lease payment,Rent,1579.02,Expense
+2020-06-27,Bonds Interest - Interest payment,Investment,3662.13,Income
+2020-06-28,Landlord Payment - Rental fee,Rent,1626.2,Expense
+2020-05-10,Electric Company - Power bill,Utilities,287.17,Expense
+2021-02-04,Gift Card - Gift purchase,Other,305.17,Expense
+2021-09-18,Lyft - Trip to downtown,Travel,157.83,Expense
+2020-03-20,Airbnb - Weekend getaway,Travel,184.53,Expense
+2020-03-31,Regal Cinemas - Movie night,Entertainment,86.91,Expense
+2020-09-12,Target - Weekly shopping,Shopping,395.64,Expense
+2020-01-02,Pizza Hut - Pasta meal,Food & Drink,368.97,Expense
+2020-06-19,Landlord Payment - Monthly lease,Rent,1221.48,Expense
+2021-01-19,H&M - Fashion purchase,Shopping,396.48,Expense
+2021-08-14,Delta Airlines - International flight,Travel,92.24,Expense
+2020-02-04,CVS Pharmacy - Healthcare items,Health & Fitness,85.73,Expense
+2020-04-17,Target - Clothing purchase,Shopping,445.09,Expense
+2020-06-13,Zara - Clothing,Shopping,175.6,Expense
+2021-09-20,XYZ Corporation - Wages,Salary,2725.29,Income
+2021-10-31,Phone Company - Phone service,Utilities,89.28,Expense
+2020-04-13,Spotify - Music subscription,Entertainment,128.69,Expense
+2021-07-21,Bonds Interest - Investment earning,Investment,2126.09,Income
+2020-08-31,Amazon - Household items,Shopping,290.17,Expense
+2021-05-17,Electric Company - Monthly electric bill,Utilities,50.95,Expense
+2020-03-30,LabCorp - Medical tests,Health & Fitness,184.06,Expense
+2020-07-23,Amazon - Electronics,Shopping,93.71,Expense
+2020-10-25,Best Buy - Laptop,Shopping,161.09,Expense
+2021-02-11,ABC Company - Salary credit,Salary,2060.02,Income
+2021-10-19,Cryptocurrency - Crypto gains,Investment,2484.08,Income
+2021-01-25,Spotify - Premium plan,Entertainment,22.94,Expense
+2021-03-26,ABC Company - Payroll,Salary,4348.32,Income
+2021-07-31,McDonald's - Lunch meal,Food & Drink,52.0,Expense
+2020-12-18,Cryptocurrency - Trading profit,Investment,1910.05,Income
+2020-03-03,Real Estate Co - Lease payment,Rent,1958.75,Expense
+2021-12-04,XYZ Corporation - Wages,Salary,2905.05,Income
+2020-03-21,Real Estate Co - Rent,Rent,1402.52,Expense
+2021-06-13,Charity Donation - Donation,Other,475.13,Expense
+2021-04-04,Water Department - Water bill,Utilities,252.12,Expense
+2020-05-09,Pizza Hut - Large pizza,Food & Drink,494.26,Expense
+2021-03-21,Delta Airlines - Domestic flight,Travel,333.35,Expense
+2020-03-09,Best Buy - Gaming console,Shopping,280.51,Expense
+2020-10-09,Cryptocurrency - Crypto gains,Investment,4146.2,Income
+2021-09-30,Bank Fee - Service charge,Other,213.08,Expense
+2020-05-31,Gift Card - Gift purchase,Other,285.72,Expense
+2020-04-13,Dr Smith Clinic - Medical consultation,Health & Fitness,264.59,Expense
+2020-09-27,Real Estate Co - Lease payment,Rent,1486.43,Expense
+2021-04-29,McDonald's - Happy meal,Food & Drink,207.46,Expense
+2021-09-25,Bank Fee - Service charge,Other,203.94,Expense
+2020-12-05,Uber - Cab service,Travel,922.42,Expense
+2021-01-16,Subway - Salad bowl,Food & Drink,162.37,Expense
+2021-05-18,H&M - Shoes,Shopping,75.85,Expense
+2021-03-29,AMC Theaters - Film screening,Entertainment,130.86,Expense
+2021-10-23,Walmart - Grocery shopping,Shopping,113.58,Expense
+2021-02-20,XYZ Corporation - Bi-weekly pay,Salary,4284.07,Income
+2021-06-11,Electric Company - Monthly electric bill,Utilities,227.39,Expense
+2021-02-17,Phone Company - Monthly plan,Utilities,57.24,Expense
+2020-07-16,Uber - City ride,Travel,52.41,Expense
+2020-02-21,PlayStation - Game purchase,Entertainment,89.45,Expense
+2021-04-20,Cryptocurrency - Trading profit,Investment,4692.29,Income
+2021-11-28,McDonald's - Happy meal,Food & Drink,249.51,Expense
+2021-04-01,Internet Provider - Monthly internet,Utilities,187.83,Expense
+2020-12-18,Gas Company - Monthly gas,Utilities,257.72,Expense
+2020-04-02,CVS Pharmacy - Pharmacy purchase,Health & Fitness,24.4,Expense
+2021-08-08,United Airlines - Air travel,Travel,240.61,Expense
+2020-07-30,LabCorp - Blood work,Health & Fitness,158.85,Expense
+2021-11-29,Pizza Hut - Medium pizza delivery,Food & Drink,327.21,Expense
+2021-09-07,McDonald's - Happy meal,Food & Drink,308.09,Expense
+2020-11-08,24 Hour Fitness - Gym fee,Health & Fitness,256.96,Expense
+2021-04-15,Walgreens - Health products,Health & Fitness,97.62,Expense
+2021-06-17,Bank Fee - Banking fee,Other,60.13,Expense
+2021-06-07,Steam - Game download,Entertainment,182.19,Expense
+2020-10-16,LabCorp - Lab tests,Health & Fitness,149.7,Expense
+2020-12-10,LabCorp - Blood work,Health & Fitness,259.83,Expense
+2020-09-24,Walgreens - Medications,Health & Fitness,160.02,Expense
+2020-09-03,Dunkin Donuts - Morning coffee,Food & Drink,208.01,Expense
+2020-11-23,Electric Company - Power bill,Utilities,174.34,Expense
+2020-10-29,24 Hour Fitness - Gym fee,Health & Fitness,122.6,Expense
+2020-02-06,Charity Donation - Charitable giving,Other,366.01,Expense
+2020-08-15,Cryptocurrency - Trading profit,Investment,2433.99,Income
+2020-11-03,Phone Company - Mobile bill,Utilities,123.45,Expense
+2021-04-27,Gas Company - Monthly gas,Utilities,252.09,Expense
+2020-07-06,PlayStation - Game purchase,Entertainment,74.45,Expense
+2020-08-16,24 Hour Fitness - Gym fee,Health & Fitness,117.79,Expense
+2021-08-22,24 Hour Fitness - Workout membership,Health & Fitness,146.46,Expense
+2021-10-11,Gift Card - Present,Other,445.82,Expense
+2021-05-27,H&M - Fashion purchase,Shopping,269.62,Expense
+2021-02-27,Dunkin Donuts - Coffee and donuts,Food & Drink,77.31,Expense
+2020-07-24,Regal Cinemas - Theater,Entertainment,268.93,Expense
+2021-04-13,Gas Company - Monthly gas,Utilities,95.09,Expense
+2020-03-23,ABC Company - Salary credit,Salary,4946.56,Income
+2020-11-16,Starbucks - Cappuccino,Food & Drink,144.03,Expense
+2020-06-21,Charity Donation - Charitable giving,Other,394.75,Expense
+2020-03-31,Phone Company - Phone service,Utilities,208.37,Expense
+2021-02-17,Landlord Payment - Monthly lease,Rent,805.6,Expense
+2021-06-30,Airbnb - Vacation rental,Travel,894.17,Expense
+2021-06-27,Uber - Ride to airport,Travel,634.15,Expense
+2020-09-11,Airbnb - Weekend getaway,Travel,146.35,Expense
+2021-01-27,Bonds Interest - Interest payment,Investment,1261.15,Income
+2020-02-16,LA Fitness - Monthly gym fee,Health & Fitness,221.07,Expense
+2021-09-02,Bonds Interest - Bond yield,Investment,4551.9,Income
+2020-05-17,Regal Cinemas - Film tickets,Entertainment,227.53,Expense
+2020-06-17,Property Management - Monthly rent,Rent,1069.19,Expense
+2020-05-14,Uber - City ride,Travel,140.7,Expense
+2021-12-29,Pizza Hut - Wings and pizza,Food & Drink,387.91,Expense
+2021-09-30,Whole Foods - Groceries,Food & Drink,334.37,Expense
+2021-10-31,Starbucks - Coffee and pastry,Food & Drink,214.22,Expense
+2021-01-24,Zara - Winter jacket,Shopping,242.45,Expense
+2020-06-05,Uber - Commute,Travel,432.45,Expense
+2020-04-13,Bonds Interest - Investment earning,Investment,3422.54,Income
+2020-05-20,Property Management - Housing payment,Rent,1662.52,Expense
+2020-04-30,CVS Pharmacy - Prescription,Health & Fitness,154.34,Expense
+2021-09-15,Hilton Hotel - Business trip accommodation,Travel,973.66,Expense
+2021-01-01,Landlord Payment - Rent payment,Rent,847.29,Expense
+2021-05-23,Chevron - Gas station,Travel,249.82,Expense
+2020-01-14,Amazon - Household items,Shopping,83.08,Expense
+2020-04-02,Stock Dividend - Investment return,Investment,3894.3,Income
+2020-09-19,Chevron - Gas station,Travel,278.84,Expense
+2020-02-21,H&M - Shoes,Shopping,438.33,Expense
+2020-10-24,Disney+ - Entertainment service,Entertainment,133.54,Expense
+2020-04-28,H&M - Clothing,Shopping,14.74,Expense
+2020-05-21,Gas Company - Natural gas charge,Utilities,273.63,Expense
+2021-09-28,LabCorp - Lab tests,Health & Fitness,118.06,Expense
+2020-12-16,Electric Company - Monthly electric bill,Utilities,150.06,Expense
+2021-04-12,24 Hour Fitness - Fitness center,Health & Fitness,256.69,Expense
+2021-03-07,Electric Company - Electricity bill,Utilities,224.04,Expense
+2020-03-01,Electric Company - Monthly electric bill,Utilities,277.81,Expense
+2021-05-09,Bank Fee - Service charge,Other,309.55,Expense
+2021-01-02,Gift Card - Card reload,Other,441.18,Expense
+2020-05-13,ABC Company - Payroll,Salary,4550.38,Income
+2021-03-27,Starbucks - Latte and sandwich,Food & Drink,330.94,Expense
+2020-01-13,Mutual Fund - Returns,Investment,4492.57,Income
+2021-06-15,Stock Dividend - Stock earnings,Investment,3646.85,Income
+2020-09-11,ABC Company - Salary credit,Salary,3705.18,Income
+2021-01-29,Phone Company - Monthly plan,Utilities,63.64,Expense
+2021-10-20,Phone Company - Phone service,Utilities,262.97,Expense
+2020-06-18,H&M - Fashion purchase,Shopping,167.11,Expense
+2020-12-04,CVS Pharmacy - Medicine,Health & Fitness,169.64,Expense
+2021-01-22,Property Management - Monthly rent,Rent,1350.91,Expense
+2021-08-09,TechCorp Inc - Monthly salary,Salary,2788.27,Income
+2020-05-01,XYZ Corporation - Income,Salary,1071.08,Income
+2021-02-17,Property Management - Housing payment,Rent,1458.92,Expense
+2020-04-03,ATM Withdrawal - Cash,Other,285.54,Expense
+2021-11-01,ABC Company - Monthly income,Salary,4301.24,Income
+2020-08-16,ABC Company - Salary credit,Salary,4069.67,Income
+2021-09-06,XYZ Corporation - Income,Salary,2453.18,Income
+2021-04-08,Amazon - Electronics,Shopping,11.08,Expense
+2020-12-29,Dr Smith Clinic - Check-up,Health & Fitness,118.43,Expense
+2020-04-18,McDonald's - Burger and fries,Food & Drink,78.82,Expense
+2021-02-23,Target - Clothing purchase,Shopping,101.9,Expense
+2021-02-06,Chevron - Fuel purchase,Travel,722.45,Expense
+2020-04-20,Property Management - Housing payment,Rent,1804.96,Expense
+2021-08-25,H&M - Fashion purchase,Shopping,234.12,Expense
+2021-08-26,Mutual Fund - Investment income,Investment,1017.35,Income
+2020-02-19,Cryptocurrency - Trading profit,Investment,2931.73,Income
+2021-06-04,Phone Company - Mobile bill,Utilities,232.62,Expense
+2020-05-11,Best Buy - Electronics purchase,Shopping,257.01,Expense
+2021-01-28,Real Estate Co - Monthly housing,Rent,1714.85,Expense
+2020-10-07,Landlord Payment - Monthly lease,Rent,1343.41,Expense
+2020-05-16,Internet Provider - Monthly internet,Utilities,225.0,Expense
+2021-06-08,LabCorp - Medical tests,Health & Fitness,259.61,Expense
+2021-12-29,Mutual Fund - Fund distribution,Investment,1838.85,Income
+2020-10-24,PlayStation - Game purchase,Entertainment,294.59,Expense
+2021-10-27,Phone Company - Monthly plan,Utilities,223.58,Expense
+2020-11-26,H&M - Accessories,Shopping,285.52,Expense
+2021-08-19,Bank Fee - Banking fee,Other,376.46,Expense
+2021-06-30,24 Hour Fitness - Workout membership,Health & Fitness,161.59,Expense
+2020-01-26,Property Management - Monthly rent,Rent,1604.31,Expense
+2020-07-23,Walgreens - Health products,Health & Fitness,208.18,Expense
+2020-05-29,Chipotle - Quesadilla,Food & Drink,109.96,Expense
+2021-07-08,Subway - Daily special,Food & Drink,60.22,Expense
+2021-11-22,Mutual Fund - Returns,Investment,3588.48,Income
+2021-02-02,Hilton Hotel - Business trip accommodation,Travel,671.2,Expense
+2021-01-25,Landlord Payment - Rental fee,Rent,1175.18,Expense
+2021-07-19,Starbucks - Latte and sandwich,Food & Drink,109.51,Expense
+2021-03-29,Airbnb - Short-term rental,Travel,555.68,Expense
+2021-09-09,United Airlines - Round trip ticket,Travel,459.84,Expense
+2021-11-30,Walmart - Clothing,Shopping,370.19,Expense
+2020-05-02,Property Management - Apartment rent,Rent,1134.93,Expense
+2020-09-27,Water Department - Utility payment,Utilities,261.5,Expense
+2020-01-06,Regal Cinemas - Theater,Entertainment,281.87,Expense
+2020-02-10,Gas Company - Monthly gas,Utilities,62.71,Expense
+2021-10-02,ATM Withdrawal - ATM,Other,397.06,Expense
+2021-07-17,Netflix - Entertainment,Entertainment,102.18,Expense
+2020-08-13,Phone Company - Mobile bill,Utilities,246.56,Expense
+2020-06-12,Real Estate Co - Monthly housing,Rent,1284.1,Expense
+2020-12-23,United Airlines - Air travel,Travel,345.25,Expense
+2021-01-04,Walgreens - Prescription refill,Health & Fitness,163.84,Expense
+2021-07-28,Starbucks - Latte and sandwich,Food & Drink,228.38,Expense
+2021-10-19,Charity Donation - Donation,Other,344.45,Expense
+2020-11-24,Property Management - Apartment rent,Rent,1107.91,Expense
+2020-10-16,Whole Foods - Weekly shopping,Food & Drink,262.01,Expense
+2021-06-04,ABC Company - Payroll,Salary,2185.74,Income
+2021-10-29,Airbnb - Short-term rental,Travel,100.7,Expense
+2020-04-08,Phone Company - Monthly plan,Utilities,51.83,Expense
+2020-03-08,United Airlines - Air travel,Travel,435.73,Expense
+2020-04-16,Shell Gas - Gasoline,Travel,751.95,Expense
+2020-06-06,Pizza Hut - Wings and pizza,Food & Drink,28.56,Expense
+2020-03-16,McDonald's - Happy meal,Food & Drink,283.46,Expense
+2021-08-11,Hilton Hotel - Weekend hotel,Travel,400.27,Expense
+2021-10-07,Landlord Payment - Monthly lease,Rent,820.27,Expense
+2021-11-20,Zara - Clothing,Shopping,324.3,Expense
+2021-09-25,H&M - Clothing,Shopping,353.43,Expense
+2020-03-15,Steam - Video game,Entertainment,94.05,Expense
+2021-12-03,Dr Smith Clinic - Doctor visit,Health & Fitness,91.64,Expense
+2021-03-24,Landlord Payment - Rental fee,Rent,836.98,Expense
+2020-06-09,Mutual Fund - Fund distribution,Investment,3987.02,Income
+2021-07-12,LabCorp - Lab tests,Health & Fitness,96.44,Expense
+2021-10-25,Netflix - Entertainment,Entertainment,263.68,Expense
+2020-05-24,Amazon - Online purchase,Shopping,290.63,Expense
+2021-02-07,Stock Dividend - Stock earnings,Investment,1840.21,Income
+2020-12-18,Shell Gas - Gas fill-up,Travel,177.74,Expense
+2020-08-14,ATM Withdrawal - Cash withdrawal,Other,66.17,Expense
+2021-11-18,Gift Card - Card reload,Other,236.02,Expense
+2021-07-16,Target - Home decor,Shopping,132.84,Expense
+2020-07-21,Bank Fee - Monthly fee,Other,185.0,Expense
+2021-11-18,Lyft - Trip to downtown,Travel,627.13,Expense
+2020-07-17,Regal Cinemas - Film tickets,Entertainment,105.22,Expense
+2021-11-06,LabCorp - Medical tests,Health & Fitness,54.19,Expense
+2021-08-03,Disney+ - Entertainment service,Entertainment,288.01,Expense
+2020-06-21,Subway - 6-inch sandwich,Food & Drink,394.97,Expense
+2021-12-30,Landlord Payment - Monthly lease,Rent,961.17,Expense
+2020-12-05,ABC Company - Monthly income,Salary,2434.97,Income
+2020-11-08,XYZ Corporation - Wages,Salary,1703.08,Income
+2021-09-13,H&M - Accessories,Shopping,430.77,Expense
+2020-05-23,Mutual Fund - Investment income,Investment,3934.18,Income
+2021-10-03,IKEA - Furniture,Shopping,447.13,Expense
+2021-06-03,Dunkin Donuts - Morning coffee,Food & Drink,293.66,Expense
+2021-08-27,Uber - Commute,Travel,552.6,Expense
+2021-07-06,XYZ Corporation - Wages,Salary,2463.27,Income
+2020-08-16,ATM Withdrawal - Cash withdrawal,Other,237.7,Expense
+2021-06-06,Best Buy - Electronics purchase,Shopping,256.06,Expense
+2021-11-09,Delta Airlines - Airfare,Travel,457.3,Expense
+2020-07-02,Charity Donation - Contribution,Other,368.68,Expense
+2021-01-02,McDonald's - Burger and fries,Food & Drink,123.56,Expense
+2020-09-27,Spotify - Music subscription,Entertainment,203.89,Expense
+2021-06-14,Regal Cinemas - Film tickets,Entertainment,276.19,Expense
+2020-02-17,Chipotle - Quesadilla,Food & Drink,60.58,Expense
+2021-06-17,LabCorp - Blood work,Health & Fitness,177.8,Expense
+2021-08-06,Internet Provider - Monthly internet,Utilities,144.63,Expense
+2021-08-24,Zara - Winter jacket,Shopping,194.4,Expense
+2020-08-16,Cryptocurrency - Digital asset sale,Investment,4268.95,Income
+2020-12-19,ABC Company - Salary credit,Salary,1026.39,Income
+2020-05-22,TechCorp Inc - Salary deposit,Salary,1308.35,Income
+2021-10-20,Walgreens - Medications,Health & Fitness,64.2,Expense
+2021-01-05,Gift Card - Card reload,Other,122.87,Expense
+2020-12-04,Best Buy - Gaming console,Shopping,244.72,Expense
+2021-08-27,Internet Provider - Internet bill,Utilities,110.92,Expense
+2020-05-10,Charity Donation - Donation,Other,318.47,Expense
+2020-02-10,Charity Donation - Donation,Other,91.51,Expense
+2020-07-03,Cryptocurrency - Trading profit,Investment,4876.97,Income
+2021-10-14,Chipotle - Quesadilla,Food & Drink,474.15,Expense
+2020-08-09,XYZ Corporation - Bi-weekly pay,Salary,4469.21,Income
+2020-06-23,Shell Gas - Gas fill-up,Travel,798.72,Expense
+2020-07-05,ATM Withdrawal - Cash withdrawal,Other,364.85,Expense
+2020-12-16,XYZ Corporation - Income,Salary,1275.37,Income
+2021-01-22,Property Management - Monthly rent,Rent,819.88,Expense
+2021-06-19,Cryptocurrency - Crypto gains,Investment,3422.04,Income
+2020-06-30,XYZ Corporation - Income,Salary,1156.15,Income
+2021-06-28,Stock Dividend - Dividend payment,Investment,2928.96,Income
+2020-05-13,Gift Card - Card reload,Other,328.12,Expense
+2021-06-18,Landlord Payment - Rent payment,Rent,1637.17,Expense
+2021-03-15,Chevron - Gas station,Travel,363.51,Expense
+2021-12-14,Gift Card - Present,Other,75.6,Expense
+2021-05-03,Lyft - Trip to downtown,Travel,606.33,Expense
+2021-07-10,Landlord Payment - Rent payment,Rent,806.56,Expense
+2020-01-08,Gift Card - Card reload,Other,13.53,Expense
+2021-11-01,Airbnb - Weekend getaway,Travel,375.02,Expense
+2020-06-07,Real Estate Co - Monthly housing,Rent,1104.36,Expense
+2021-07-02,Real Estate Co - Lease payment,Rent,1534.26,Expense
+2021-11-27,Property Management - Apartment rent,Rent,1462.53,Expense
+2021-07-24,TechCorp Inc - Monthly salary,Salary,3236.38,Income
+2021-05-10,LA Fitness - Fitness subscription,Health & Fitness,109.86,Expense
+2021-12-23,Real Estate Co - Rent,Rent,1826.0,Expense
+2021-11-06,IKEA - Home decor,Shopping,228.83,Expense
+2021-12-17,Electric Company - Electricity bill,Utilities,177.09,Expense
+2020-12-12,Stock Dividend - Dividend payment,Investment,2556.41,Income
+2021-10-13,Dunkin Donuts - Coffee and donuts,Food & Drink,413.4,Expense
+2021-04-27,Bank Fee - Service charge,Other,41.4,Expense
+2020-08-15,Netflix - Entertainment,Entertainment,20.95,Expense
+2021-01-28,Real Estate Co - Monthly housing,Rent,1425.21,Expense
+2021-12-29,Gift Card - Gift purchase,Other,323.74,Expense
+2021-03-25,McDonald's - Happy meal,Food & Drink,105.43,Expense
+2021-09-05,Mutual Fund - Returns,Investment,1677.93,Income
+2020-02-06,Spotify - Streaming,Entertainment,10.08,Expense
+2020-06-10,Target - Electronics,Shopping,183.03,Expense
+2021-02-08,Real Estate Co - Rent,Rent,1421.29,Expense
+2021-12-21,Amazon - Books and supplies,Shopping,365.81,Expense
+2021-07-26,ATM Withdrawal - ATM,Other,482.01,Expense
+2020-10-10,United Airlines - Round trip ticket,Travel,931.12,Expense
+2021-08-11,Subway - 6-inch sandwich,Food & Drink,209.5,Expense
+2020-04-19,Stock Dividend - Investment return,Investment,2177.01,Income
+2020-04-29,Bonds Interest - Investment earning,Investment,4252.59,Income
+2021-08-11,LabCorp - Blood work,Health & Fitness,290.16,Expense
+2021-07-30,TechCorp Inc - Monthly salary,Salary,4844.95,Income
+2021-04-14,XYZ Corporation - Wages,Salary,2927.88,Income
+2020-09-21,Best Buy - Headphones,Shopping,341.69,Expense
+2020-08-23,Regal Cinemas - Film tickets,Entertainment,159.79,Expense
+2020-01-10,Walgreens - Health products,Health & Fitness,36.97,Expense
+2021-11-20,Netflix - Entertainment,Entertainment,280.1,Expense
+2021-05-02,AMC Theaters - Movie tickets,Entertainment,269.35,Expense
+2020-10-02,Water Department - Monthly water charge,Utilities,234.28,Expense
+2020-08-28,Hilton Hotel - Hotel stay,Travel,244.62,Expense
+2020-09-12,ATM Withdrawal - Cash withdrawal,Other,391.68,Expense
+2020-05-02,IKEA - Bedroom furniture,Shopping,310.78,Expense
+2021-07-08,Dunkin Donuts - Breakfast sandwich,Food & Drink,191.89,Expense
+2020-11-18,XYZ Corporation - Bi-weekly pay,Salary,2963.22,Income
+2021-06-07,24 Hour Fitness - Workout membership,Health & Fitness,227.55,Expense
+2020-05-11,Whole Foods - Fresh vegetables,Food & Drink,244.38,Expense
+2021-07-07,Whole Foods - Weekly shopping,Food & Drink,202.92,Expense
+2021-12-03,Internet Provider - Internet bill,Utilities,224.56,Expense
+2021-04-16,PlayStation - Game purchase,Entertainment,13.43,Expense
+2020-08-03,Real Estate Co - Rent,Rent,1190.52,Expense
+2021-09-19,Walgreens - Prescription refill,Health & Fitness,86.23,Expense
+2020-10-02,XYZ Corporation - Bi-weekly pay,Salary,2463.7,Income
+2021-05-25,Property Management - Apartment rent,Rent,1640.86,Expense
+2021-01-16,Disney+ - Entertainment service,Entertainment,91.09,Expense
+2020-07-03,Charity Donation - Contribution,Other,346.15,Expense
+2020-04-12,Walgreens - Prescription refill,Health & Fitness,135.34,Expense
+2021-01-25,Delta Airlines - Airfare,Travel,483.53,Expense
+2020-01-10,Internet Provider - Broadband service,Utilities,83.62,Expense
+2021-10-07,Bonds Interest - Bond yield,Investment,2200.14,Income
+2021-07-29,Gift Card - Present,Other,58.5,Expense
+2020-06-16,McDonald's - Happy meal,Food & Drink,243.5,Expense
+2021-10-06,Best Buy - Electronics purchase,Shopping,137.29,Expense
+2021-01-03,Bonds Interest - Bond yield,Investment,1079.34,Income
+2020-05-04,Disney+ - Streaming subscription,Entertainment,177.29,Expense
+2021-10-27,Mutual Fund - Investment income,Investment,2420.44,Income
+2021-11-20,Cryptocurrency - Trading profit,Investment,2787.72,Income
+2020-03-21,Real Estate Co - Lease payment,Rent,1356.5,Expense
+2020-05-28,Gas Company - Natural gas charge,Utilities,207.82,Expense
+2021-08-08,Property Management - Monthly rent,Rent,994.4,Expense
+2020-08-21,AMC Theaters - Film screening,Entertainment,94.49,Expense
+2020-09-30,Bank Fee - Monthly fee,Other,444.97,Expense
+2021-01-06,Bank Fee - Monthly fee,Other,91.99,Expense
+2020-01-24,Water Department - Utility payment,Utilities,112.91,Expense
+2021-12-18,Walmart - Clothing,Shopping,204.55,Expense
+2020-04-07,Best Buy - Laptop,Shopping,22.92,Expense
+2021-02-10,Stock Dividend - Dividend payment,Investment,2049.81,Income
+2020-06-08,IKEA - Bedroom furniture,Shopping,161.59,Expense
+2020-09-10,24 Hour Fitness - Fitness center,Health & Fitness,46.66,Expense
+2021-06-23,Electric Company - Electricity bill,Utilities,215.89,Expense
+2020-11-29,ABC Company - Salary credit,Salary,4739.43,Income
+2021-07-15,TechCorp Inc - Paycheck,Salary,3157.15,Income
+2021-08-28,Bank Fee - Banking fee,Other,376.97,Expense
+2021-07-31,Real Estate Co - Monthly housing,Rent,1567.43,Expense
+2020-11-13,Regal Cinemas - Theater,Entertainment,75.87,Expense
+2020-04-01,ABC Company - Monthly income,Salary,2648.82,Income
+2020-06-08,CVS Pharmacy - Prescription,Health & Fitness,161.76,Expense
+2020-05-19,AMC Theaters - Cinema,Entertainment,165.18,Expense
+2021-12-05,ABC Company - Monthly income,Salary,1036.53,Income
+2021-03-16,Dr Smith Clinic - Doctor visit,Health & Fitness,241.06,Expense
+2021-07-15,Spotify - Premium plan,Entertainment,265.83,Expense
+2021-03-23,Property Management - Monthly rent,Rent,1657.93,Expense
+2021-10-23,Landlord Payment - Rent payment,Rent,1115.58,Expense
+2021-03-08,Hilton Hotel - Weekend hotel,Travel,655.49,Expense
+2021-06-28,24 Hour Fitness - Workout membership,Health & Fitness,257.51,Expense
+2020-07-05,Gas Company - Gas bill,Utilities,209.22,Expense
+2021-09-24,ABC Company - Salary credit,Salary,3491.02,Income
+2020-07-11,Netflix - Monthly subscription,Entertainment,24.39,Expense
+2021-07-01,McDonald's - Lunch meal,Food & Drink,148.24,Expense
+2020-05-08,XYZ Corporation - Wages,Salary,1931.24,Income
+2020-06-03,Pizza Hut - Medium pizza delivery,Food & Drink,177.54,Expense
+2020-11-15,ABC Company - Monthly income,Salary,3787.74,Income
+2020-02-02,Netflix - Monthly subscription,Entertainment,26.25,Expense
+2021-02-05,Zara - Fashion items,Shopping,98.99,Expense
+2020-09-13,Property Management - Monthly rent,Rent,1969.52,Expense
+2020-09-11,Landlord Payment - Rent payment,Rent,1685.14,Expense
+2020-02-04,Chevron - Fill up tank,Travel,775.58,Expense
+2021-06-17,Chevron - Gas station,Travel,687.81,Expense
+2020-11-15,Spotify - Streaming,Entertainment,221.19,Expense
+2021-07-16,Stock Dividend - Stock earnings,Investment,2924.92,Income
+2020-11-01,Airbnb - Vacation rental,Travel,866.38,Expense
+2020-08-11,Walmart - Grocery shopping,Shopping,169.01,Expense
+2020-06-20,Dr Smith Clinic - Doctor visit,Health & Fitness,124.78,Expense
+2020-09-05,Starbucks - Cappuccino,Food & Drink,347.32,Expense
+2020-06-07,Disney+ - Streaming subscription,Entertainment,82.13,Expense
+2021-05-26,IKEA - Kitchen items,Shopping,466.12,Expense
+2021-10-02,Starbucks - Latte and sandwich,Food & Drink,325.84,Expense
+2021-12-19,Stock Dividend - Dividend payment,Investment,2951.37,Income
+2020-11-20,Bonds Interest - Bond yield,Investment,3932.76,Income
+2020-01-22,Landlord Payment - Rental fee,Rent,961.68,Expense
+2020-02-10,XYZ Corporation - Bi-weekly pay,Salary,3236.1,Income
+2021-07-09,TechCorp Inc - Paycheck,Salary,1746.51,Income
+2020-12-22,PlayStation - Online gaming,Entertainment,89.84,Expense
+2021-09-05,Mutual Fund - Fund distribution,Investment,3124.55,Income
+2021-04-05,LA Fitness - Fitness subscription,Health & Fitness,116.46,Expense
+2020-01-01,Cryptocurrency - Trading profit,Investment,1742.14,Income
+2020-01-20,ATM Withdrawal - Cash,Other,127.01,Expense
+2020-03-05,Cryptocurrency - Crypto gains,Investment,3096.28,Income
+2021-05-24,Mutual Fund - Returns,Investment,2132.52,Income
+2021-02-23,Netflix - Monthly subscription,Entertainment,161.73,Expense
+2020-03-09,Dunkin Donuts - Coffee and donuts,Food & Drink,97.53,Expense
+2020-02-02,Lyft - Trip to downtown,Travel,207.78,Expense
+2020-02-02,Bank Fee - Banking fee,Other,250.06,Expense
+2021-09-30,ATM Withdrawal - Cash withdrawal,Other,189.51,Expense
+2021-09-12,Amazon - Electronics,Shopping,331.32,Expense
+2020-03-22,XYZ Corporation - Wages,Salary,2443.7,Income
+2021-03-01,Disney+ - Streaming subscription,Entertainment,248.86,Expense
+2020-09-29,Stock Dividend - Investment return,Investment,1281.55,Income
+2020-11-07,Walmart - Household items,Shopping,59.6,Expense
+2020-08-24,Cryptocurrency - Crypto gains,Investment,1772.48,Income
+2021-11-03,Delta Airlines - International flight,Travel,751.19,Expense
+2021-10-15,ATM Withdrawal - Cash,Other,234.77,Expense
+2021-11-12,Property Management - Monthly rent,Rent,1750.95,Expense
+2021-07-17,Real Estate Co - Lease payment,Rent,1589.04,Expense
+2021-06-30,Bank Fee - Monthly fee,Other,452.22,Expense
+2021-07-17,Disney+ - Entertainment service,Entertainment,129.58,Expense
+2021-10-10,Real Estate Co - Lease payment,Rent,1530.1,Expense
+2021-07-30,Mutual Fund - Investment income,Investment,4062.83,Income
+2020-09-17,Regal Cinemas - Film tickets,Entertainment,288.35,Expense
+2020-01-01,Subway - Footlong sub,Food & Drink,263.63,Expense
+2020-11-05,Subway - 6-inch sandwich,Food & Drink,115.26,Expense
+2020-11-18,Dunkin Donuts - Morning coffee,Food & Drink,412.95,Expense
+2021-07-20,Mutual Fund - Fund distribution,Investment,1150.95,Income
+2020-12-30,Water Department - Monthly water charge,Utilities,141.77,Expense
+2021-08-19,United Airlines - Round trip ticket,Travel,814.85,Expense
+2020-04-04,Bank Fee - Banking fee,Other,459.76,Expense
+2020-03-20,Disney+ - Entertainment service,Entertainment,60.14,Expense
+2021-12-07,Gift Card - Card reload,Other,324.7,Expense
+2020-02-08,Bank Fee - Service charge,Other,392.26,Expense
+2020-12-08,Disney+ - Entertainment service,Entertainment,130.79,Expense
+2020-05-03,Uber - Cab service,Travel,73.05,Expense
+2021-06-20,Subway - 6-inch sandwich,Food & Drink,170.15,Expense
+2021-12-15,Delta Airlines - Flight ticket,Travel,680.16,Expense
+2021-02-06,XYZ Corporation - Income,Salary,3018.92,Income
+2020-08-15,Landlord Payment - Monthly lease,Rent,977.61,Expense
+2020-12-10,Best Buy - Laptop,Shopping,278.59,Expense
+2020-09-25,Best Buy - Gaming console,Shopping,389.17,Expense
+2020-05-13,Internet Provider - Monthly internet,Utilities,99.53,Expense
+2021-02-08,Charity Donation - Contribution,Other,311.84,Expense
+2021-06-20,United Airlines - Flight booking,Travel,280.93,Expense
+2021-03-16,PlayStation - Gaming subscription,Entertainment,35.98,Expense
+2021-11-18,Landlord Payment - Monthly lease,Rent,1217.97,Expense
+2020-11-24,Steam - Game download,Entertainment,17.02,Expense
+2020-11-08,Gas Company - Monthly gas,Utilities,255.4,Expense
+2021-03-28,Charity Donation - Charitable giving,Other,31.99,Expense
+2020-08-27,Airbnb - Vacation rental,Travel,762.58,Expense
+2020-03-28,IKEA - Furniture,Shopping,129.09,Expense
+2021-09-27,Gas Company - Gas bill,Utilities,135.82,Expense
+2020-04-23,24 Hour Fitness - Gym fee,Health & Fitness,16.6,Expense
+2020-08-02,Mutual Fund - Fund distribution,Investment,3185.7,Income
+2020-09-21,Cryptocurrency - Trading profit,Investment,3919.69,Income
+2020-05-24,Pizza Hut - Large pizza,Food & Drink,135.17,Expense
+2020-03-02,Walgreens - Prescription refill,Health & Fitness,189.21,Expense
+2020-02-24,XYZ Corporation - Wages,Salary,1266.39,Income
+2021-11-07,LabCorp - Medical tests,Health & Fitness,114.46,Expense
+2020-04-20,Subway - Daily special,Food & Drink,123.27,Expense
+2021-01-24,Stock Dividend - Stock earnings,Investment,2938.65,Income
+2021-09-03,Stock Dividend - Dividend payment,Investment,1795.5,Income
+2021-04-13,Stock Dividend - Dividend payment,Investment,1989.57,Income
+2021-06-26,LA Fitness - Monthly gym fee,Health & Fitness,124.09,Expense
+2020-06-09,Subway - Salad bowl,Food & Drink,184.14,Expense
+2020-11-05,Hilton Hotel - Hotel stay,Travel,633.28,Expense
+2021-01-31,Whole Foods - Weekly shopping,Food & Drink,120.54,Expense
+2020-12-15,Real Estate Co - Rent,Rent,905.35,Expense
+2021-01-26,Mutual Fund - Investment income,Investment,1961.44,Income
+2020-06-05,Landlord Payment - Rental fee,Rent,1195.14,Expense
+2021-07-09,Water Department - Utility payment,Utilities,84.64,Expense
+2021-07-08,Delta Airlines - Domestic flight,Travel,694.76,Expense
+2021-06-20,Internet Provider - Internet bill,Utilities,214.06,Expense
+2021-08-01,Gas Company - Gas bill,Utilities,189.34,Expense
+2020-05-01,Gas Company - Gas bill,Utilities,231.77,Expense
+2020-11-22,Landlord Payment - Monthly lease,Rent,1331.61,Expense
+2021-10-14,Walgreens - Medications,Health & Fitness,40.96,Expense
+2020-07-08,Dunkin Donuts - Morning coffee,Food & Drink,312.3,Expense
+2021-09-12,Charity Donation - Contribution,Other,123.77,Expense
+2021-12-04,Subway - Footlong sub,Food & Drink,347.19,Expense
+2021-05-03,Phone Company - Monthly plan,Utilities,167.19,Expense
+2021-10-27,Spotify - Premium plan,Entertainment,152.52,Expense
+2020-05-20,Water Department - Water bill,Utilities,58.06,Expense
+2020-01-16,24 Hour Fitness - Workout membership,Health & Fitness,225.29,Expense
+2020-07-26,Lyft - Ride share,Travel,928.56,Expense
+2021-03-25,Bank Fee - Banking fee,Other,169.2,Expense
+2021-04-13,Shell Gas - Car gas,Travel,780.69,Expense
+2021-09-14,Real Estate Co - Lease payment,Rent,1272.98,Expense
+2021-08-08,Gift Card - Card reload,Other,63.56,Expense
+2021-04-12,McDonald's - Burger and fries,Food & Drink,492.08,Expense
+2020-02-10,Cryptocurrency - Trading profit,Investment,4060.64,Income
+2020-02-20,Hilton Hotel - Weekend hotel,Travel,410.08,Expense
+2020-11-07,24 Hour Fitness - Workout membership,Health & Fitness,132.51,Expense
+2021-09-19,Chipotle - Tacos,Food & Drink,237.15,Expense
+2021-10-23,TechCorp Inc - Paycheck,Salary,3002.63,Income
+2020-07-03,Charity Donation - Charitable giving,Other,212.64,Expense
+2021-04-06,McDonald's - Burger and fries,Food & Drink,299.25,Expense
+2021-12-30,Chevron - Fuel purchase,Travel,265.08,Expense
+2021-12-09,Electric Company - Electricity bill,Utilities,78.54,Expense
+2021-04-05,Netflix - Entertainment,Entertainment,215.11,Expense
+2021-06-07,Charity Donation - Charitable giving,Other,279.67,Expense
+2020-02-14,Gas Company - Monthly gas,Utilities,267.83,Expense
+2020-06-02,Water Department - Water bill,Utilities,242.29,Expense
+2020-02-22,Landlord Payment - Monthly lease,Rent,1676.19,Expense
+2021-04-01,LabCorp - Lab tests,Health & Fitness,44.09,Expense
+2020-05-14,Uber - Commute,Travel,31.96,Expense
+2021-05-24,XYZ Corporation - Wages,Salary,3431.94,Income
+2021-05-20,United Airlines - Air travel,Travel,666.28,Expense
+2021-04-09,Landlord Payment - Rent payment,Rent,1521.46,Expense
+2020-01-07,Hilton Hotel - Business trip accommodation,Travel,636.06,Expense
+2020-07-31,McDonald's - Breakfast combo,Food & Drink,36.98,Expense
+2020-12-23,McDonald's - Lunch meal,Food & Drink,336.83,Expense
+2021-09-09,LA Fitness - Gym membership,Health & Fitness,24.22,Expense
+2021-03-02,Water Department - Utility payment,Utilities,121.1,Expense
+2021-11-07,Charity Donation - Charitable giving,Other,377.17,Expense
+2021-01-03,Starbucks - Latte and sandwich,Food & Drink,168.18,Expense
+2021-01-23,H&M - Fashion purchase,Shopping,423.22,Expense
+2020-03-07,24 Hour Fitness - Workout membership,Health & Fitness,45.39,Expense
+2020-10-08,Steam - Gaming purchase,Entertainment,162.15,Expense
+2021-12-13,Uber - Ride to airport,Travel,579.94,Expense
+2021-10-06,Stock Dividend - Stock earnings,Investment,3896.3,Income
+2021-09-11,24 Hour Fitness - Fitness center,Health & Fitness,255.86,Expense
+2020-09-22,Bonds Interest - Interest payment,Investment,3457.16,Income
+2021-05-23,Cryptocurrency - Digital asset sale,Investment,4231.92,Income
+2021-09-16,Hilton Hotel - Hotel stay,Travel,21.55,Expense
+2020-01-25,XYZ Corporation - Wages,Salary,3949.87,Income
+2020-07-31,Bank Fee - Monthly fee,Other,32.29,Expense
+2020-12-24,Mutual Fund - Fund distribution,Investment,3562.47,Income
+2021-12-07,LA Fitness - Gym membership,Health & Fitness,99.25,Expense
+2021-06-02,Bonds Interest - Interest payment,Investment,1455.35,Income
+2020-12-07,Regal Cinemas - Theater,Entertainment,174.99,Expense
+2020-01-30,Water Department - Monthly water charge,Utilities,258.46,Expense
+2021-11-19,ABC Company - Payroll,Salary,3582.61,Income
+2021-05-08,Internet Provider - Monthly internet,Utilities,273.98,Expense
+2021-04-18,Real Estate Co - Rent,Rent,1802.13,Expense
+2020-11-02,ATM Withdrawal - Cash,Other,272.58,Expense
+2020-08-01,ATM Withdrawal - ATM,Other,42.44,Expense
+2020-06-01,CVS Pharmacy - Healthcare items,Health & Fitness,295.25,Expense
+2021-10-03,Mutual Fund - Returns,Investment,3422.76,Income
+2020-07-10,Gift Card - Present,Other,355.58,Expense
+2020-11-18,Subway - Daily special,Food & Drink,52.53,Expense
+2020-08-31,Regal Cinemas - Film tickets,Entertainment,72.68,Expense
+2020-11-05,Electric Company - Monthly electric bill,Utilities,246.24,Expense
+2020-07-25,Best Buy - Laptop,Shopping,401.52,Expense
+2021-05-27,Water Department - Monthly water charge,Utilities,280.91,Expense
+2021-06-20,LA Fitness - Gym membership,Health & Fitness,233.15,Expense
+2020-04-10,Mutual Fund - Fund distribution,Investment,3898.28,Income
+2021-04-15,Real Estate Co - Monthly housing,Rent,939.0,Expense
+2020-11-14,Chipotle - Burrito bowl,Food & Drink,173.31,Expense
+2020-02-17,Zara - Winter jacket,Shopping,21.02,Expense
+2020-11-15,Airbnb - Vacation rental,Travel,208.69,Expense
+2020-10-10,Bonds Interest - Bond yield,Investment,3684.5,Income
+2020-10-06,Water Department - Monthly water charge,Utilities,78.62,Expense
+2021-09-29,Stock Dividend - Dividend payment,Investment,3170.11,Income
+2021-07-16,AMC Theaters - Movie tickets,Entertainment,283.55,Expense
+2020-10-17,Charity Donation - Donation,Other,44.91,Expense
+2021-09-19,Steam - Gaming purchase,Entertainment,24.71,Expense
+2020-01-30,XYZ Corporation - Wages,Salary,1423.71,Income
+2020-02-25,Best Buy - Gaming console,Shopping,97.7,Expense
+2021-09-02,Bank Fee - Banking fee,Other,184.26,Expense
+2020-12-06,Lyft - Trip to downtown,Travel,576.43,Expense
+2020-04-05,TechCorp Inc - Monthly salary,Salary,2241.57,Income
+2021-10-21,ABC Company - Payroll,Salary,4789.79,Income
+2020-05-27,ATM Withdrawal - ATM,Other,202.12,Expense
+2021-12-17,Disney+ - Entertainment service,Entertainment,141.45,Expense
+2020-01-31,Best Buy - Laptop,Shopping,182.21,Expense
+2021-04-17,Gas Company - Natural gas charge,Utilities,201.11,Expense
+2020-05-10,Stock Dividend - Stock earnings,Investment,4270.21,Income
+2020-04-19,Steam - Game download,Entertainment,30.57,Expense
+2020-11-05,Cryptocurrency - Digital asset sale,Investment,3362.14,Income
+2020-09-01,Charity Donation - Contribution,Other,87.92,Expense
+2021-05-08,Property Management - Apartment rent,Rent,1049.89,Expense
+2021-12-11,Bank Fee - Monthly fee,Other,287.93,Expense
+2020-12-16,Mutual Fund - Fund distribution,Investment,3650.45,Income
+2020-03-20,Bank Fee - Service charge,Other,300.16,Expense
+2021-04-19,Steam - Video game,Entertainment,248.39,Expense
+2020-06-29,24 Hour Fitness - Workout membership,Health & Fitness,183.5,Expense
+2021-12-02,Bank Fee - Monthly fee,Other,252.2,Expense
+2021-11-07,Starbucks - Morning coffee,Food & Drink,410.35,Expense
+2021-08-17,Dunkin Donuts - Coffee and donuts,Food & Drink,333.83,Expense
+2021-04-08,Bonds Interest - Bond yield,Investment,3462.29,Income
+2021-04-02,United Airlines - Air travel,Travel,879.88,Expense
+2020-11-02,ATM Withdrawal - ATM,Other,361.72,Expense
+2020-12-18,Zara - Clothing,Shopping,309.63,Expense
+2021-06-06,Property Management - Apartment rent,Rent,874.89,Expense
+2021-07-16,Starbucks - Latte and sandwich,Food & Drink,63.75,Expense
+2020-10-15,McDonald's - Burger and fries,Food & Drink,354.09,Expense
+2021-02-07,PlayStation - Online gaming,Entertainment,127.75,Expense
+2021-03-21,Mutual Fund - Returns,Investment,1693.64,Income
+2020-05-22,Shell Gas - Fuel,Travel,843.16,Expense
+2020-06-06,LabCorp - Lab tests,Health & Fitness,48.94,Expense
+2020-03-14,McDonald's - Burger and fries,Food & Drink,332.38,Expense
+2020-05-19,Walmart - Grocery shopping,Shopping,431.47,Expense
+2021-12-13,Bank Fee - Banking fee,Other,98.1,Expense
+2021-06-05,Real Estate Co - Lease payment,Rent,1261.66,Expense
+2020-08-19,Internet Provider - Monthly internet,Utilities,51.86,Expense
+2021-05-25,Hilton Hotel - Weekend hotel,Travel,928.03,Expense
+2021-08-13,Netflix - Monthly subscription,Entertainment,174.76,Expense
+2021-12-22,Netflix - Entertainment,Entertainment,149.64,Expense
+2021-12-08,Walmart - General shopping,Shopping,237.82,Expense
+2020-03-21,Stock Dividend - Dividend payment,Investment,2889.81,Income
+2021-11-10,IKEA - Kitchen items,Shopping,310.39,Expense
+2020-12-17,Stock Dividend - Stock earnings,Investment,2816.14,Income
+2021-04-25,ATM Withdrawal - ATM,Other,182.93,Expense
+2020-10-28,Walgreens - Medications,Health & Fitness,211.56,Expense
+2021-09-03,LabCorp - Medical tests,Health & Fitness,85.53,Expense
+2021-10-06,XYZ Corporation - Wages,Salary,3291.44,Income
+2021-11-03,LabCorp - Medical tests,Health & Fitness,17.92,Expense
+2021-05-11,Walmart - Household items,Shopping,427.21,Expense
+2020-10-11,Walgreens - Prescription refill,Health & Fitness,91.48,Expense
+2020-09-20,Chipotle - Burrito bowl,Food & Drink,305.87,Expense
+2021-08-28,Internet Provider - Broadband service,Utilities,251.96,Expense
+2020-09-24,Chevron - Fuel purchase,Travel,803.38,Expense
+2020-02-03,Netflix - Monthly subscription,Entertainment,182.71,Expense
+2020-06-06,ABC Company - Monthly income,Salary,1951.79,Income
+2021-03-26,Water Department - Utility payment,Utilities,233.59,Expense
+2020-12-19,Chipotle - Quesadilla,Food & Drink,380.19,Expense
+2020-04-28,McDonald's - Burger and fries,Food & Drink,205.38,Expense
+2020-11-04,XYZ Corporation - Income,Salary,1934.65,Income
+2021-11-30,Landlord Payment - Monthly lease,Rent,974.18,Expense
+2021-03-21,Subway - Daily special,Food & Drink,197.18,Expense
+2020-11-19,Stock Dividend - Dividend payment,Investment,4670.85,Income
+2021-10-14,Disney+ - Entertainment service,Entertainment,187.04,Expense
+2021-10-29,LA Fitness - Monthly gym fee,Health & Fitness,87.46,Expense
+2020-04-10,LabCorp - Medical tests,Health & Fitness,123.43,Expense
+2021-11-22,United Airlines - Air travel,Travel,350.66,Expense
+2021-12-07,Gas Company - Monthly gas,Utilities,52.64,Expense
+2020-01-09,Amazon - Household items,Shopping,57.87,Expense
+2020-04-16,ABC Company - Payroll,Salary,3901.0,Income
+2020-09-14,Uber - Ride to airport,Travel,627.01,Expense
+2020-02-28,Charity Donation - Contribution,Other,322.66,Expense
+2021-12-26,Amazon - Electronics,Shopping,194.22,Expense
+2021-10-25,Charity Donation - Donation,Other,350.87,Expense
+2020-09-16,24 Hour Fitness - Fitness center,Health & Fitness,281.49,Expense
+2021-10-16,ABC Company - Monthly income,Salary,3768.89,Income
+2021-11-14,AMC Theaters - Movie tickets,Entertainment,236.41,Expense
+2020-10-10,Pizza Hut - Pasta meal,Food & Drink,173.0,Expense
+2020-03-02,LA Fitness - Gym membership,Health & Fitness,137.77,Expense
+2021-05-18,Shell Gas - Gas fill-up,Travel,652.57,Expense
+2020-04-21,Phone Company - Phone service,Utilities,104.6,Expense
+2021-10-20,Best Buy - Electronics purchase,Shopping,60.61,Expense
+2020-03-15,Zara - Winter jacket,Shopping,390.85,Expense
+2020-01-20,TechCorp Inc - Paycheck,Salary,3561.34,Income
+2020-02-08,Landlord Payment - Rent payment,Rent,1640.07,Expense
+2021-02-04,Gift Card - Card reload,Other,356.73,Expense
+2021-05-17,ABC Company - Monthly income,Salary,4376.2,Income
+2020-03-12,Mutual Fund - Fund distribution,Investment,2537.7,Income
+2021-12-06,TechCorp Inc - Paycheck,Salary,3141.22,Income
+2021-01-02,PlayStation - Online gaming,Entertainment,126.18,Expense
+2021-10-09,Target - Weekly shopping,Shopping,49.42,Expense
+2021-04-15,LabCorp - Lab tests,Health & Fitness,61.22,Expense
+2020-02-10,Real Estate Co - Rent,Rent,1158.64,Expense
+2021-02-03,IKEA - Kitchen items,Shopping,248.39,Expense
+2021-10-09,XYZ Corporation - Wages,Salary,1559.77,Income
+2020-07-16,Chipotle - Tacos,Food & Drink,249.72,Expense
+2020-03-05,Bonds Interest - Bond yield,Investment,3135.76,Income
+2021-04-05,Starbucks - Latte and sandwich,Food & Drink,37.47,Expense
+2020-02-13,Property Management - Monthly rent,Rent,1768.52,Expense
+2021-11-14,Cryptocurrency - Trading profit,Investment,4480.8,Income
+2021-07-03,Phone Company - Mobile bill,Utilities,281.2,Expense
+2020-02-07,Internet Provider - Monthly internet,Utilities,54.77,Expense
+2021-09-25,McDonald's - Breakfast combo,Food & Drink,17.04,Expense
+2021-10-09,Subway - Footlong sub,Food & Drink,233.53,Expense
+2020-06-23,Gift Card - Gift purchase,Other,65.95,Expense
+2021-09-01,Charity Donation - Donation,Other,404.18,Expense
+2021-03-12,Disney+ - Entertainment service,Entertainment,104.03,Expense
+2021-12-01,Charity Donation - Charitable giving,Other,419.85,Expense
+2020-08-06,Whole Foods - Organic produce,Food & Drink,174.4,Expense
+2020-05-03,Walgreens - Health products,Health & Fitness,58.73,Expense
+2021-01-13,Mutual Fund - Investment income,Investment,1974.58,Income
+2021-08-18,McDonald's - Lunch meal,Food & Drink,397.62,Expense
+2021-10-09,Bank Fee - Service charge,Other,17.66,Expense
+2021-05-13,Amazon - Online purchase,Shopping,97.91,Expense
+2020-04-01,ATM Withdrawal - ATM,Other,349.82,Expense
+2021-05-02,Water Department - Water bill,Utilities,209.96,Expense
+2021-06-19,ABC Company - Payroll,Salary,4752.36,Income
+2021-09-17,Whole Foods - Organic produce,Food & Drink,361.43,Expense
+2021-09-18,IKEA - Kitchen items,Shopping,180.45,Expense
+2020-01-05,Mutual Fund - Fund distribution,Investment,1470.03,Income
+2021-06-26,Zara - Winter jacket,Shopping,432.74,Expense
+2021-07-06,Mutual Fund - Investment income,Investment,4081.33,Income
+2021-11-06,Hilton Hotel - Hotel stay,Travel,209.84,Expense
+2020-06-01,ABC Company - Payroll,Salary,1639.04,Income
+2020-02-14,Chipotle - Quesadilla,Food & Drink,149.68,Expense
+2021-03-21,LA Fitness - Fitness subscription,Health & Fitness,243.49,Expense
+2021-04-09,Starbucks - Coffee and pastry,Food & Drink,463.18,Expense
+2020-06-29,Electric Company - Monthly electric bill,Utilities,178.73,Expense
+2020-03-13,Chevron - Fill up tank,Travel,588.17,Expense
+2021-03-05,Airbnb - Vacation rental,Travel,783.4,Expense
+2020-11-29,Lyft - Ride share,Travel,742.99,Expense
+2020-07-23,Property Management - Monthly rent,Rent,1365.19,Expense
+2021-05-11,Pizza Hut - Medium pizza delivery,Food & Drink,115.92,Expense
+2021-09-16,TechCorp Inc - Monthly salary,Salary,2493.94,Income
+2021-04-13,Airbnb - Weekend getaway,Travel,218.17,Expense
+2020-05-10,Chipotle - Burrito bowl,Food & Drink,147.5,Expense
+2020-04-23,ABC Company - Monthly income,Salary,1684.81,Income
+2020-12-17,Hilton Hotel - Business trip accommodation,Travel,173.65,Expense
+2021-10-15,Charity Donation - Contribution,Other,485.37,Expense
+2020-08-23,Best Buy - Gaming console,Shopping,432.48,Expense
+2020-08-09,Bank Fee - Monthly fee,Other,146.79,Expense
+2021-03-14,United Airlines - Round trip ticket,Travel,445.56,Expense
+2020-08-15,Charity Donation - Contribution,Other,450.14,Expense
+2021-03-03,Starbucks - Cappuccino,Food & Drink,369.4,Expense
+2021-05-31,Pizza Hut - Pasta meal,Food & Drink,244.84,Expense
+2021-12-14,Best Buy - Gaming console,Shopping,127.85,Expense
+2021-07-25,Chipotle - Lunch special,Food & Drink,475.47,Expense
+2020-05-15,AMC Theaters - Movie tickets,Entertainment,197.82,Expense
+2020-04-02,Pizza Hut - Wings and pizza,Food & Drink,89.28,Expense
+2021-04-15,Gift Card - Present,Other,237.24,Expense
+2020-05-21,Property Management - Apartment rent,Rent,1552.17,Expense
+2021-12-21,Dunkin Donuts - Morning coffee,Food & Drink,44.64,Expense
+2021-12-08,Steam - Video game,Entertainment,96.01,Expense
+2020-10-03,Charity Donation - Contribution,Other,49.67,Expense
+2020-12-09,Whole Foods - Weekly shopping,Food & Drink,445.11,Expense
+2020-04-23,Landlord Payment - Monthly lease,Rent,1542.96,Expense
+2021-01-09,Spotify - Streaming,Entertainment,172.05,Expense
+2020-03-09,Mutual Fund - Fund distribution,Investment,4925.01,Income
+2020-09-01,Stock Dividend - Investment return,Investment,2913.97,Income
+2021-08-17,United Airlines - Round trip ticket,Travel,365.66,Expense
+2020-09-30,Cryptocurrency - Digital asset sale,Investment,1217.84,Income
+2021-01-16,Regal Cinemas - Film tickets,Entertainment,155.42,Expense
+2020-05-05,XYZ Corporation - Income,Salary,3713.23,Income
+2021-06-29,24 Hour Fitness - Fitness center,Health & Fitness,116.76,Expense
+2021-11-20,Walmart - Grocery shopping,Shopping,52.78,Expense
+2021-02-04,Gas Company - Gas bill,Utilities,77.34,Expense
+2020-10-09,IKEA - Home decor,Shopping,253.2,Expense
+2020-07-28,Stock Dividend - Stock earnings,Investment,2666.15,Income
+2021-11-29,Mutual Fund - Investment income,Investment,2386.8,Income
+2021-03-30,Subway - 6-inch sandwich,Food & Drink,40.85,Expense
+2020-08-25,Bonds Interest - Bond yield,Investment,3314.82,Income
+2021-11-02,Regal Cinemas - Theater,Entertainment,203.1,Expense
+2021-06-26,Cryptocurrency - Digital asset sale,Investment,2216.33,Income
+2020-05-15,Walgreens - Health products,Health & Fitness,75.77,Expense
+2021-01-15,CVS Pharmacy - Medicine,Health & Fitness,112.41,Expense
+2021-04-11,Phone Company - Mobile bill,Utilities,227.95,Expense
+2020-10-19,Water Department - Utility payment,Utilities,223.21,Expense
+2021-11-13,Water Department - Water bill,Utilities,79.23,Expense
+2020-11-20,Charity Donation - Charitable giving,Other,137.6,Expense
+2020-07-07,Uber - Commute,Travel,978.46,Expense
+2020-05-31,Regal Cinemas - Theater,Entertainment,292.89,Expense
+2021-06-30,CVS Pharmacy - Prescription,Health & Fitness,127.32,Expense
+2021-05-26,Internet Provider - Broadband service,Utilities,89.01,Expense
+2021-07-13,Bonds Interest - Investment earning,Investment,3821.81,Income
+2021-04-30,Dr Smith Clinic - Check-up,Health & Fitness,52.65,Expense
+2021-08-01,ABC Company - Salary credit,Salary,1449.26,Income
+2021-05-05,McDonald's - Lunch meal,Food & Drink,160.96,Expense
+2021-02-15,Charity Donation - Charitable giving,Other,185.12,Expense
+2020-11-30,Whole Foods - Organic produce,Food & Drink,295.88,Expense
+2020-08-15,Walgreens - Medications,Health & Fitness,34.24,Expense
+2021-04-01,Zara - Fashion items,Shopping,105.28,Expense
+2020-11-21,Gift Card - Card reload,Other,186.92,Expense
+2020-05-31,Landlord Payment - Monthly lease,Rent,1247.4,Expense
+2020-10-18,AMC Theaters - Cinema,Entertainment,293.48,Expense
+2021-07-28,Walmart - Grocery shopping,Shopping,373.35,Expense
+2021-03-01,ABC Company - Payroll,Salary,4222.69,Income
+2021-03-10,Property Management - Housing payment,Rent,1517.52,Expense
+2020-05-27,Hilton Hotel - Weekend hotel,Travel,988.61,Expense
+2021-06-21,Netflix - Entertainment,Entertainment,229.27,Expense
+2020-03-31,Pizza Hut - Wings and pizza,Food & Drink,213.11,Expense
+2021-07-23,XYZ Corporation - Income,Salary,4020.97,Income
+2020-05-20,Delta Airlines - International flight,Travel,303.67,Expense
+2021-05-17,Dunkin Donuts - Breakfast sandwich,Food & Drink,418.95,Expense
+2020-11-07,XYZ Corporation - Income,Salary,2853.81,Income
+2020-01-28,McDonald's - Happy meal,Food & Drink,157.08,Expense
+2021-10-17,TechCorp Inc - Paycheck,Salary,3663.65,Income
+2020-10-21,Property Management - Apartment rent,Rent,1888.15,Expense
+2021-10-22,Uber - Ride to airport,Travel,769.42,Expense
+2021-05-19,Zara - Winter jacket,Shopping,294.72,Expense
+2021-08-02,Landlord Payment - Rental fee,Rent,1623.1,Expense
+2021-12-11,Target - Home decor,Shopping,424.19,Expense
+2020-06-15,Gift Card - Gift purchase,Other,166.64,Expense
+2021-12-10,Gas Company - Gas bill,Utilities,63.22,Expense
+2021-01-04,Real Estate Co - Lease payment,Rent,858.46,Expense
+2020-10-25,Stock Dividend - Investment return,Investment,1775.26,Income
+2021-10-05,Electric Company - Power bill,Utilities,238.16,Expense
+2021-07-10,Disney+ - Entertainment service,Entertainment,249.78,Expense
+2021-12-02,LA Fitness - Fitness subscription,Health & Fitness,212.41,Expense
+2021-01-06,Zara - Winter jacket,Shopping,413.42,Expense
+2020-01-14,Phone Company - Phone service,Utilities,143.25,Expense
+2021-05-11,Landlord Payment - Rent payment,Rent,922.9,Expense
+2020-06-07,Mutual Fund - Fund distribution,Investment,4180.43,Income
+2021-07-26,Gift Card - Present,Other,235.64,Expense
+2020-03-19,H&M - Shoes,Shopping,462.47,Expense
+2021-05-06,AMC Theaters - Film screening,Entertainment,115.14,Expense
+2021-03-28,ATM Withdrawal - Cash withdrawal,Other,357.85,Expense
+2020-01-30,Walmart - Clothing,Shopping,429.84,Expense
+2020-05-25,Hilton Hotel - Hotel stay,Travel,225.64,Expense
+2020-03-21,Real Estate Co - Rent,Rent,893.28,Expense
+2021-05-10,Property Management - Monthly rent,Rent,929.38,Expense
+2021-11-06,Stock Dividend - Stock earnings,Investment,1475.69,Income
+2020-09-16,Starbucks - Latte and sandwich,Food & Drink,337.12,Expense
+2020-04-08,Zara - Jeans and shirt,Shopping,297.93,Expense
+2020-07-23,Gas Company - Gas bill,Utilities,72.69,Expense
+2020-10-11,ATM Withdrawal - ATM,Other,88.67,Expense
+2021-05-27,Charity Donation - Contribution,Other,289.42,Expense
+2020-04-11,Gift Card - Card reload,Other,116.33,Expense
+2020-07-15,Walgreens - Prescription refill,Health & Fitness,11.26,Expense
+2020-04-11,Chevron - Gas station,Travel,704.17,Expense
+2020-07-08,XYZ Corporation - Wages,Salary,1723.39,Income
+2020-12-29,Landlord Payment - Rent payment,Rent,1417.1,Expense
+2021-02-21,H&M - Accessories,Shopping,70.57,Expense
+2020-04-22,Mutual Fund - Investment income,Investment,4049.09,Income
+2021-12-22,Dr Smith Clinic - Check-up,Health & Fitness,21.78,Expense
+2020-12-01,TechCorp Inc - Monthly salary,Salary,2134.45,Income
+2021-09-06,LabCorp - Blood work,Health & Fitness,75.5,Expense
+2021-02-21,24 Hour Fitness - Workout membership,Health & Fitness,258.46,Expense
+2021-05-02,Spotify - Music subscription,Entertainment,299.63,Expense
+2021-05-18,Best Buy - Gaming console,Shopping,266.1,Expense
+2021-11-23,Amazon - Electronics,Shopping,203.46,Expense
+2021-12-12,Gift Card - Card reload,Other,463.39,Expense
+2020-06-21,Target - Clothing purchase,Shopping,175.93,Expense
+2021-09-01,Property Management - Monthly rent,Rent,1805.73,Expense
+2021-05-26,LabCorp - Medical tests,Health & Fitness,182.16,Expense
+2021-10-21,Landlord Payment - Monthly lease,Rent,1600.01,Expense
+2021-02-18,XYZ Corporation - Bi-weekly pay,Salary,1589.5,Income
+2021-04-10,Amazon - Books and supplies,Shopping,249.78,Expense
+2020-08-24,Electric Company - Electricity bill,Utilities,234.45,Expense
+2020-03-10,XYZ Corporation - Wages,Salary,4888.29,Income
+2021-01-26,ATM Withdrawal - Cash withdrawal,Other,158.35,Expense
+2021-09-30,H&M - Clothing,Shopping,333.93,Expense
+2021-06-16,ABC Company - Payroll,Salary,2174.25,Income
+2021-05-24,XYZ Corporation - Bi-weekly pay,Salary,3169.75,Income
+2021-07-07,Stock Dividend - Dividend payment,Investment,4962.85,Income
+2020-05-01,Landlord Payment - Monthly lease,Rent,1823.45,Expense
+2021-03-29,TechCorp Inc - Salary deposit,Salary,1707.48,Income
+2021-11-06,LabCorp - Lab tests,Health & Fitness,152.53,Expense
+2020-05-17,LabCorp - Blood work,Health & Fitness,151.36,Expense
+2020-04-22,Bank Fee - Banking fee,Other,281.35,Expense
+2021-07-06,Bank Fee - Monthly fee,Other,285.51,Expense
+2020-06-09,Stock Dividend - Stock earnings,Investment,2053.56,Income
+2021-08-28,Real Estate Co - Monthly housing,Rent,1223.32,Expense
+2020-10-18,Netflix - Monthly subscription,Entertainment,181.23,Expense
+2020-05-11,AMC Theaters - Film screening,Entertainment,179.35,Expense
+2021-10-02,Regal Cinemas - Movie night,Entertainment,134.16,Expense
+2020-12-31,Landlord Payment - Rent payment,Rent,1593.49,Expense
+2020-09-10,Hilton Hotel - Business trip accommodation,Travel,103.24,Expense
+2021-12-05,H&M - Accessories,Shopping,66.09,Expense
+2020-06-22,Whole Foods - Weekly shopping,Food & Drink,28.32,Expense
+2021-11-04,Real Estate Co - Monthly housing,Rent,1881.69,Expense
+2020-09-30,Chipotle - Lunch special,Food & Drink,298.11,Expense
+2020-11-20,Real Estate Co - Lease payment,Rent,1186.91,Expense
+2020-04-10,TechCorp Inc - Paycheck,Salary,3700.45,Income
+2020-12-10,XYZ Corporation - Income,Salary,2358.16,Income
+2021-09-21,LA Fitness - Monthly gym fee,Health & Fitness,68.51,Expense
+2021-10-12,H&M - Shoes,Shopping,150.8,Expense
+2020-02-18,Dr Smith Clinic - Medical consultation,Health & Fitness,243.33,Expense
+2021-10-01,IKEA - Furniture,Shopping,300.01,Expense
+2020-10-06,Zara - Fashion items,Shopping,219.28,Expense
+2020-12-21,IKEA - Kitchen items,Shopping,257.27,Expense
+2020-11-03,Real Estate Co - Monthly housing,Rent,1176.02,Expense
+2021-02-28,Landlord Payment - Rental fee,Rent,1418.44,Expense
+2021-11-18,Mutual Fund - Fund distribution,Investment,3511.38,Income
+2021-06-12,Phone Company - Phone service,Utilities,103.24,Expense
+2021-04-23,LabCorp - Medical tests,Health & Fitness,244.59,Expense
+2021-03-20,Gift Card - Card reload,Other,108.32,Expense
+2021-04-18,Water Department - Water bill,Utilities,236.61,Expense
+2020-11-03,Landlord Payment - Monthly lease,Rent,1832.22,Expense
+2020-03-06,Shell Gas - Fuel,Travel,827.24,Expense
+2021-10-23,Gas Company - Monthly gas,Utilities,200.31,Expense
+2021-02-19,Lyft - Ride share,Travel,208.08,Expense
+2020-09-08,24 Hour Fitness - Gym fee,Health & Fitness,172.35,Expense
+2021-03-22,Real Estate Co - Rent,Rent,1042.39,Expense
+2020-10-06,Electric Company - Monthly electric bill,Utilities,247.42,Expense
+2020-10-11,Mutual Fund - Returns,Investment,4410.08,Income
+2021-05-12,Starbucks - Coffee and pastry,Food & Drink,163.81,Expense
+2020-11-01,Best Buy - Electronics purchase,Shopping,339.12,Expense
+2020-04-02,Real Estate Co - Rent,Rent,1083.25,Expense
+2021-08-07,Stock Dividend - Investment return,Investment,3656.87,Income
+2021-08-17,Bonds Interest - Bond yield,Investment,4538.26,Income
+2020-08-31,Gift Card - Present,Other,171.35,Expense
+2021-08-21,Real Estate Co - Monthly housing,Rent,1083.13,Expense
+2021-03-09,Delta Airlines - Flight ticket,Travel,191.65,Expense
+2020-10-08,ABC Company - Monthly income,Salary,4451.6,Income
+2020-02-27,XYZ Corporation - Bi-weekly pay,Salary,3798.47,Income
+2020-04-25,Steam - Gaming purchase,Entertainment,147.71,Expense
+2020-09-09,Walgreens - Health products,Health & Fitness,147.81,Expense
+2021-01-11,CVS Pharmacy - Prescription,Health & Fitness,254.03,Expense
+2021-11-09,Chipotle - Tacos,Food & Drink,133.96,Expense
+2021-01-28,LabCorp - Medical tests,Health & Fitness,115.23,Expense
+2021-12-02,Zara - Jeans and shirt,Shopping,430.25,Expense
+2021-02-01,Pizza Hut - Wings and pizza,Food & Drink,157.44,Expense
+2020-08-29,Walgreens - Medications,Health & Fitness,275.61,Expense
+2021-10-08,Disney+ - Entertainment service,Entertainment,238.9,Expense
+2020-10-07,H&M - Fashion purchase,Shopping,240.83,Expense
+2021-02-26,PlayStation - Online gaming,Entertainment,264.26,Expense
+2020-04-12,Gas Company - Monthly gas,Utilities,66.59,Expense
+2021-03-06,ATM Withdrawal - ATM,Other,350.65,Expense
+2020-02-23,Internet Provider - Monthly internet,Utilities,84.02,Expense
+2021-02-14,Hilton Hotel - Weekend hotel,Travel,584.29,Expense
+2020-04-23,Water Department - Utility payment,Utilities,228.39,Expense
+2021-10-26,Phone Company - Monthly plan,Utilities,152.58,Expense
+2020-11-23,ABC Company - Salary credit,Salary,1534.04,Income
+2020-06-26,ATM Withdrawal - ATM,Other,107.35,Expense
+2021-02-28,Spotify - Premium plan,Entertainment,264.15,Expense
+2021-08-07,Uber - Ride to airport,Travel,924.65,Expense
+2021-10-24,Charity Donation - Donation,Other,487.32,Expense
+2020-07-22,LabCorp - Lab tests,Health & Fitness,24.44,Expense
+2021-09-24,Real Estate Co - Lease payment,Rent,979.1,Expense
+2021-01-11,Phone Company - Mobile bill,Utilities,53.53,Expense
+2021-06-22,Landlord Payment - Rental fee,Rent,1392.98,Expense
+2020-08-17,United Airlines - Round trip ticket,Travel,302.2,Expense
+2021-05-21,Property Management - Apartment rent,Rent,1827.61,Expense
+2021-09-06,Hilton Hotel - Business trip accommodation,Travel,683.64,Expense
+2021-03-04,Internet Provider - Internet bill,Utilities,57.19,Expense
+2020-09-25,Chevron - Fuel purchase,Travel,382.24,Expense
+2021-12-01,TechCorp Inc - Salary deposit,Salary,2875.53,Income
+2020-11-27,Real Estate Co - Rent,Rent,1656.0,Expense
+2021-12-26,Real Estate Co - Monthly housing,Rent,1107.47,Expense
+2020-04-07,Stock Dividend - Dividend payment,Investment,2331.45,Income
+2020-08-28,ABC Company - Salary credit,Salary,4757.29,Income
+2021-09-04,Starbucks - Latte and sandwich,Food & Drink,257.23,Expense
+2021-01-25,24 Hour Fitness - Fitness center,Health & Fitness,117.56,Expense
+2021-07-26,Whole Foods - Organic produce,Food & Drink,137.54,Expense
+2021-05-30,ABC Company - Monthly income,Salary,1527.68,Income
+2020-11-20,Cryptocurrency - Crypto gains,Investment,2041.62,Income
+2020-11-16,McDonald's - Burger and fries,Food & Drink,437.12,Expense
+2020-10-14,Regal Cinemas - Film tickets,Entertainment,271.81,Expense
+2020-09-26,ATM Withdrawal - Cash,Other,163.38,Expense
+2020-06-17,PlayStation - Online gaming,Entertainment,231.47,Expense
+2020-06-03,Cryptocurrency - Crypto gains,Investment,1755.68,Income
+2020-02-25,Delta Airlines - Flight ticket,Travel,480.84,Expense
+2020-06-16,ABC Company - Payroll,Salary,4980.81,Income
+2021-05-21,Pizza Hut - Wings and pizza,Food & Drink,494.52,Expense
+2021-07-28,ABC Company - Monthly income,Salary,1449.96,Income
+2020-05-31,Target - Home decor,Shopping,109.83,Expense
+2020-10-17,Water Department - Utility payment,Utilities,177.18,Expense
+2020-10-06,Charity Donation - Contribution,Other,499.02,Expense
+2020-01-05,Mutual Fund - Investment income,Investment,4681.65,Income
+2020-09-09,XYZ Corporation - Wages,Salary,4549.47,Income
+2020-01-27,LabCorp - Medical tests,Health & Fitness,45.38,Expense
+2021-01-17,Gift Card - Present,Other,85.35,Expense
+2020-03-24,XYZ Corporation - Income,Salary,2919.42,Income
+2021-10-05,Dr Smith Clinic - Check-up,Health & Fitness,11.68,Expense
+2020-02-14,Bank Fee - Monthly fee,Other,474.24,Expense
+2021-08-05,Water Department - Water bill,Utilities,250.39,Expense
+2020-10-16,Disney+ - Streaming subscription,Entertainment,225.7,Expense
+2021-07-14,Bank Fee - Service charge,Other,205.44,Expense
+2020-07-01,Shell Gas - Gasoline,Travel,40.1,Expense
+2020-08-01,Internet Provider - Broadband service,Utilities,121.23,Expense
+2021-10-31,Electric Company - Monthly electric bill,Utilities,172.71,Expense
+2021-03-18,LabCorp - Medical tests,Health & Fitness,48.07,Expense
+2021-11-12,H&M - Accessories,Shopping,261.2,Expense
+2021-05-16,ABC Company - Monthly income,Salary,2073.92,Income
+2021-09-06,Property Management - Apartment rent,Rent,1773.19,Expense
+2021-09-20,Internet Provider - Monthly internet,Utilities,156.5,Expense
+2020-02-11,Bonds Interest - Bond yield,Investment,3705.76,Income
+2021-10-25,Internet Provider - Monthly internet,Utilities,207.39,Expense
+2021-06-21,Target - Electronics,Shopping,224.3,Expense
+2021-05-04,Walgreens - Medications,Health & Fitness,208.45,Expense
+2020-11-03,Shell Gas - Fuel,Travel,577.16,Expense
+2021-07-18,Amazon - Online purchase,Shopping,260.22,Expense
+2021-02-26,Best Buy - Electronics purchase,Shopping,184.17,Expense
+2021-08-22,H&M - Clothing,Shopping,65.83,Expense
+2021-11-08,TechCorp Inc - Salary deposit,Salary,4371.64,Income
+2020-02-16,Best Buy - Electronics purchase,Shopping,163.83,Expense
+2021-04-10,XYZ Corporation - Bi-weekly pay,Salary,2365.34,Income
+2020-07-10,Delta Airlines - Flight ticket,Travel,752.09,Expense
+2021-09-10,LabCorp - Lab tests,Health & Fitness,135.8,Expense
+2020-01-19,Pizza Hut - Large pizza,Food & Drink,16.52,Expense
+2021-11-02,ABC Company - Salary credit,Salary,2620.37,Income
+2021-11-04,Bank Fee - Monthly fee,Other,313.06,Expense
+2021-09-23,PlayStation - Gaming subscription,Entertainment,289.31,Expense
+2021-11-22,Landlord Payment - Rent payment,Rent,950.11,Expense
+2020-01-15,Lyft - Ride share,Travel,702.11,Expense
+2020-07-11,McDonald's - Burger and fries,Food & Drink,327.83,Expense
+2021-10-27,Shell Gas - Gas fill-up,Travel,104.37,Expense
+2021-04-19,Internet Provider - Broadband service,Utilities,55.45,Expense
+2020-06-19,Internet Provider - Broadband service,Utilities,167.87,Expense
+2021-04-05,Charity Donation - Donation,Other,154.47,Expense
+2021-02-05,Subway - Footlong sub,Food & Drink,60.31,Expense
+2021-12-31,Landlord Payment - Monthly lease,Rent,1684.49,Expense
+2021-09-02,Bonds Interest - Interest payment,Investment,2949.99,Income
+2021-05-12,Cryptocurrency - Crypto gains,Investment,3857.16,Income
+2021-06-24,Pizza Hut - Wings and pizza,Food & Drink,281.1,Expense
+2020-10-01,Landlord Payment - Rent payment,Rent,1393.75,Expense
+2021-10-23,Regal Cinemas - Theater,Entertainment,136.51,Expense
+2020-06-14,LabCorp - Lab tests,Health & Fitness,146.08,Expense
+2021-03-24,United Airlines - Air travel,Travel,910.89,Expense
+2020-12-13,Bank Fee - Service charge,Other,442.75,Expense
+2021-12-29,Landlord Payment - Rental fee,Rent,1583.0,Expense
+2021-01-03,TechCorp Inc - Paycheck,Salary,1828.83,Income
+2021-12-08,IKEA - Bedroom furniture,Shopping,73.26,Expense
+2020-07-23,Phone Company - Phone service,Utilities,75.23,Expense
+2021-03-01,ABC Company - Payroll,Salary,1837.73,Income
+2020-02-18,Subway - Salad bowl,Food & Drink,184.95,Expense
+2020-06-11,Phone Company - Mobile bill,Utilities,251.7,Expense
+2020-12-11,Property Management - Housing payment,Rent,1072.03,Expense
+2021-07-29,Chevron - Gas station,Travel,993.79,Expense
+2020-12-29,Dunkin Donuts - Morning coffee,Food & Drink,141.07,Expense
+2020-06-03,Stock Dividend - Investment return,Investment,1201.69,Income
+2021-03-24,TechCorp Inc - Salary deposit,Salary,4126.61,Income
+2021-09-16,H&M - Clothing,Shopping,258.58,Expense
+2020-06-20,H&M - Shoes,Shopping,456.38,Expense
+2020-06-09,LabCorp - Blood work,Health & Fitness,230.97,Expense
+2021-05-25,Walmart - General shopping,Shopping,173.96,Expense
+2020-05-21,H&M - Shoes,Shopping,225.16,Expense
+2021-03-01,McDonald's - Burger and fries,Food & Drink,177.25,Expense
+2021-06-01,Electric Company - Monthly electric bill,Utilities,143.11,Expense
+2021-02-28,PlayStation - Gaming subscription,Entertainment,81.18,Expense
+2021-06-26,Property Management - Monthly rent,Rent,1762.12,Expense
+2021-02-27,Landlord Payment - Rental fee,Rent,1753.53,Expense
+2021-01-05,Pizza Hut - Medium pizza delivery,Food & Drink,387.37,Expense
+2021-06-13,Amazon - Books and supplies,Shopping,164.25,Expense
+2020-06-17,Property Management - Apartment rent,Rent,1711.03,Expense
+2021-11-07,Phone Company - Mobile bill,Utilities,294.43,Expense
+2021-12-31,Bonds Interest - Bond yield,Investment,2608.01,Income
+2021-11-28,Bonds Interest - Investment earning,Investment,3970.79,Income
+2020-12-18,Dunkin Donuts - Breakfast sandwich,Food & Drink,451.1,Expense
+2021-09-17,Internet Provider - Broadband service,Utilities,210.97,Expense
+2021-07-11,Bank Fee - Banking fee,Other,179.17,Expense
+2021-10-26,Property Management - Apartment rent,Rent,901.14,Expense
+2021-07-04,Regal Cinemas - Theater,Entertainment,218.48,Expense
+2020-05-09,Bonds Interest - Interest payment,Investment,1371.28,Income
+2021-07-19,Dr Smith Clinic - Medical consultation,Health & Fitness,229.54,Expense
+2020-06-12,Starbucks - Latte and sandwich,Food & Drink,128.26,Expense
+2020-11-07,Real Estate Co - Rent,Rent,1678.38,Expense
+2021-01-16,LabCorp - Medical tests,Health & Fitness,112.8,Expense
+2020-02-18,Best Buy - Electronics purchase,Shopping,290.49,Expense
+2020-01-06,ABC Company - Payroll,Salary,4221.55,Income
+2021-08-18,Charity Donation - Charitable giving,Other,156.61,Expense
+2021-11-13,Charity Donation - Contribution,Other,195.06,Expense
+2020-09-10,Target - Clothing purchase,Shopping,413.19,Expense
+2021-01-04,TechCorp Inc - Salary deposit,Salary,3846.56,Income
+2021-02-25,Amazon - Online purchase,Shopping,218.19,Expense
+2020-05-13,TechCorp Inc - Monthly salary,Salary,1312.29,Income
+2021-11-24,Cryptocurrency - Trading profit,Investment,3235.87,Income
+2021-02-08,Dr Smith Clinic - Medical consultation,Health & Fitness,194.57,Expense
+2021-03-26,XYZ Corporation - Bi-weekly pay,Salary,4295.25,Income
+2020-05-27,Mutual Fund - Investment income,Investment,3844.6,Income
+2020-05-12,Stock Dividend - Investment return,Investment,1850.57,Income
+2021-04-29,Chipotle - Tacos,Food & Drink,472.59,Expense
+2021-01-13,Zara - Fashion items,Shopping,64.06,Expense
+2021-01-13,ATM Withdrawal - Cash withdrawal,Other,266.16,Expense
+2020-04-30,AMC Theaters - Cinema,Entertainment,97.95,Expense
+2021-05-12,Dunkin Donuts - Coffee and donuts,Food & Drink,79.65,Expense
+2021-08-26,Property Management - Apartment rent,Rent,1866.87,Expense
+2020-08-08,Internet Provider - Internet bill,Utilities,80.58,Expense
+2020-12-23,H&M - Clothing,Shopping,214.61,Expense
+2021-08-09,Dr Smith Clinic - Medical consultation,Health & Fitness,271.08,Expense
+2021-01-21,XYZ Corporation - Income,Salary,1531.24,Income
+2020-05-21,Cryptocurrency - Digital asset sale,Investment,3668.88,Income
+2020-06-01,Netflix - Entertainment,Entertainment,202.71,Expense
+2021-02-23,Property Management - Apartment rent,Rent,1206.8,Expense
+2020-02-16,XYZ Corporation - Bi-weekly pay,Salary,3583.67,Income
+2020-06-18,Whole Foods - Weekly shopping,Food & Drink,284.91,Expense
+2020-05-06,Stock Dividend - Dividend payment,Investment,4820.67,Income
+2021-07-08,Gift Card - Card reload,Other,265.66,Expense
+2021-05-02,Stock Dividend - Dividend payment,Investment,3633.02,Income
+2021-06-28,Electric Company - Monthly electric bill,Utilities,246.69,Expense
+2020-09-08,Bank Fee - Service charge,Other,405.39,Expense
+2021-09-13,Regal Cinemas - Theater,Entertainment,23.05,Expense
+2020-01-24,Regal Cinemas - Movie night,Entertainment,130.33,Expense
+2021-06-24,Regal Cinemas - Film tickets,Entertainment,36.4,Expense
+2020-04-11,Mutual Fund - Investment income,Investment,1576.14,Income
+2020-09-18,Walmart - General shopping,Shopping,476.56,Expense
+2021-11-25,Electric Company - Power bill,Utilities,290.28,Expense
+2020-07-04,Chipotle - Burrito bowl,Food & Drink,156.03,Expense
+2020-04-11,Spotify - Premium plan,Entertainment,268.97,Expense
+2020-09-21,Property Management - Monthly rent,Rent,1043.07,Expense
+2021-09-03,Charity Donation - Charitable giving,Other,259.22,Expense
+2021-05-31,Property Management - Apartment rent,Rent,872.76,Expense
+2021-04-20,Cryptocurrency - Crypto gains,Investment,2936.69,Income
+2021-02-21,Uber - Commute,Travel,562.99,Expense
+2021-08-23,Walmart - Clothing,Shopping,159.26,Expense
+2021-02-20,TechCorp Inc - Paycheck,Salary,3001.73,Income
+2020-05-25,Steam - Video game,Entertainment,236.79,Expense
+2021-07-04,Real Estate Co - Lease payment,Rent,850.15,Expense
+2021-04-20,ATM Withdrawal - Cash,Other,486.32,Expense
+2020-01-01,Pizza Hut - Wings and pizza,Food & Drink,302.96,Expense
+2021-11-27,Landlord Payment - Rental fee,Rent,1055.3,Expense
+2021-06-06,CVS Pharmacy - Medicine,Health & Fitness,224.36,Expense
+2021-07-30,Target - Home decor,Shopping,203.7,Expense
+2020-05-05,Phone Company - Phone service,Utilities,269.57,Expense
+2020-08-03,ATM Withdrawal - Cash,Other,473.25,Expense
+2021-10-12,LabCorp - Blood work,Health & Fitness,89.17,Expense
+2021-11-09,AMC Theaters - Movie tickets,Entertainment,143.34,Expense
+2021-09-05,Netflix - Entertainment,Entertainment,48.78,Expense
+2020-01-03,Bank Fee - Service charge,Other,451.71,Expense
+2021-11-19,Internet Provider - Monthly internet,Utilities,273.82,Expense
+2021-12-21,ABC Company - Salary credit,Salary,1324.6,Income
+2021-10-26,Zara - Clothing,Shopping,447.36,Expense
+2021-11-18,XYZ Corporation - Wages,Salary,2411.98,Income
+2021-01-20,ATM Withdrawal - ATM,Other,96.82,Expense
+2021-12-14,Starbucks - Cappuccino,Food & Drink,191.54,Expense
+2020-07-16,TechCorp Inc - Salary deposit,Salary,3972.58,Income
+2020-10-14,Spotify - Music subscription,Entertainment,246.72,Expense
+2021-10-02,LabCorp - Lab tests,Health & Fitness,77.93,Expense
+2021-05-20,Netflix - Streaming service,Entertainment,152.92,Expense
+2021-12-21,Charity Donation - Donation,Other,106.08,Expense
+2021-10-15,Property Management - Apartment rent,Rent,1482.92,Expense
+2021-05-20,Phone Company - Mobile bill,Utilities,214.96,Expense
+2021-08-02,Charity Donation - Donation,Other,298.2,Expense
+2020-03-07,Gas Company - Monthly gas,Utilities,263.87,Expense
+2021-06-19,Walgreens - Prescription refill,Health & Fitness,16.7,Expense
+2021-12-10,Bonds Interest - Investment earning,Investment,3240.46,Income
+2021-04-09,Pizza Hut - Large pizza,Food & Drink,428.39,Expense
+2020-11-26,Landlord Payment - Monthly lease,Rent,946.06,Expense
+2021-06-14,ABC Company - Monthly income,Salary,3069.03,Income
+2020-02-14,Uber - Commute,Travel,920.02,Expense
+2021-06-29,ABC Company - Payroll,Salary,2567.44,Income
+2020-12-08,Zara - Clothing,Shopping,495.23,Expense
+2020-08-19,Property Management - Monthly rent,Rent,1036.25,Expense
+2020-12-03,CVS Pharmacy - Prescription,Health & Fitness,18.08,Expense
+2021-03-18,Whole Foods - Weekly shopping,Food & Drink,421.85,Expense
+2020-09-10,Best Buy - Headphones,Shopping,479.81,Expense
+2020-02-25,Steam - Video game,Entertainment,283.63,Expense
+2021-09-06,Bank Fee - Service charge,Other,316.42,Expense
+2021-08-15,Amazon - Online purchase,Shopping,459.19,Expense
+2021-01-21,Disney+ - Streaming subscription,Entertainment,236.97,Expense
+2020-03-04,TechCorp Inc - Monthly salary,Salary,3442.95,Income
+2021-03-18,Amazon - Online purchase,Shopping,284.04,Expense
+2020-10-28,Landlord Payment - Rent payment,Rent,1540.76,Expense
+2021-02-24,Uber - Cab service,Travel,396.24,Expense
+2021-03-14,Gift Card - Present,Other,328.95,Expense
+2021-11-22,Pizza Hut - Wings and pizza,Food & Drink,298.03,Expense
+2020-04-20,Amazon - Online purchase,Shopping,300.51,Expense
+2020-07-17,Charity Donation - Contribution,Other,259.36,Expense
+2020-12-29,Landlord Payment - Rental fee,Rent,1545.02,Expense
+2020-07-09,Delta Airlines - Flight ticket,Travel,79.28,Expense
+2020-11-15,Bank Fee - Banking fee,Other,480.27,Expense
+2021-01-01,Dr Smith Clinic - Check-up,Health & Fitness,234.89,Expense
+2020-05-30,ABC Company - Salary credit,Salary,2371.6,Income
+2021-01-12,Whole Foods - Organic produce,Food & Drink,38.09,Expense
+2021-06-03,Stock Dividend - Stock earnings,Investment,2375.26,Income
+2020-07-24,Lyft - Trip to downtown,Travel,205.57,Expense
+2021-05-02,XYZ Corporation - Income,Salary,2324.58,Income
+2021-08-15,ATM Withdrawal - Cash,Other,156.82,Expense
+2020-12-02,Electric Company - Monthly electric bill,Utilities,269.03,Expense
+2020-02-13,TechCorp Inc - Salary deposit,Salary,3555.07,Income
+2021-12-10,Chevron - Fill up tank,Travel,228.88,Expense
+2021-05-07,Disney+ - Entertainment service,Entertainment,69.54,Expense
+2020-07-07,Subway - Footlong sub,Food & Drink,46.13,Expense
+2020-01-31,Stock Dividend - Dividend payment,Investment,2162.3,Income
+2020-07-18,ATM Withdrawal - Cash withdrawal,Other,487.9,Expense
+2020-07-22,Hilton Hotel - Hotel stay,Travel,234.57,Expense
+2020-09-25,Gas Company - Monthly gas,Utilities,111.49,Expense
+2020-07-19,McDonald's - Happy meal,Food & Drink,456.22,Expense
+2020-01-22,Internet Provider - Monthly internet,Utilities,246.85,Expense
+2020-04-23,Spotify - Premium plan,Entertainment,142.3,Expense
+2021-01-13,PlayStation - Game purchase,Entertainment,282.94,Expense
+2021-09-30,Real Estate Co - Rent,Rent,942.19,Expense
+2020-05-13,United Airlines - Air travel,Travel,390.63,Expense
+2021-01-18,Steam - Gaming purchase,Entertainment,293.32,Expense
+2020-09-07,Dunkin Donuts - Morning coffee,Food & Drink,297.79,Expense
+2021-07-02,Walgreens - Health products,Health & Fitness,81.68,Expense
+2021-10-06,Walgreens - Prescription refill,Health & Fitness,290.83,Expense
+2021-05-15,Lyft - Trip to downtown,Travel,795.18,Expense
+2021-09-21,Walmart - Grocery shopping,Shopping,378.14,Expense
+2021-10-22,Bonds Interest - Bond yield,Investment,3075.57,Income
+2020-07-02,PlayStation - Online gaming,Entertainment,162.39,Expense
+2021-05-09,ABC Company - Monthly income,Salary,3324.75,Income
+2021-10-15,Gift Card - Gift purchase,Other,117.57,Expense
+2020-07-26,TechCorp Inc - Monthly salary,Salary,1874.37,Income
+2021-03-11,Real Estate Co - Rent,Rent,1922.6,Expense
+2021-01-18,Dr Smith Clinic - Doctor visit,Health & Fitness,48.96,Expense
+2020-03-27,24 Hour Fitness - Fitness center,Health & Fitness,111.96,Expense
+2021-08-20,Pizza Hut - Wings and pizza,Food & Drink,218.79,Expense
+2021-04-23,Landlord Payment - Monthly lease,Rent,1765.41,Expense
+2020-11-20,24 Hour Fitness - Workout membership,Health & Fitness,62.07,Expense
+2020-08-27,LabCorp - Lab tests,Health & Fitness,114.14,Expense
+2020-03-25,Dr Smith Clinic - Check-up,Health & Fitness,168.53,Expense
+2020-03-21,Walgreens - Medications,Health & Fitness,44.39,Expense
+2021-01-03,Whole Foods - Organic produce,Food & Drink,173.54,Expense
+2021-11-22,AMC Theaters - Cinema,Entertainment,226.11,Expense
+2021-11-30,Walgreens - Prescription refill,Health & Fitness,185.17,Expense
+2020-05-21,Bonds Interest - Interest payment,Investment,4080.3,Income
+2020-10-15,Disney+ - Entertainment service,Entertainment,284.29,Expense
+2021-08-16,Pizza Hut - Medium pizza delivery,Food & Drink,434.08,Expense
+2020-08-21,United Airlines - Round trip ticket,Travel,249.05,Expense
+2021-08-24,Cryptocurrency - Trading profit,Investment,4257.59,Income
+2020-12-14,Target - Clothing purchase,Shopping,220.11,Expense
+2021-12-15,Property Management - Apartment rent,Rent,1339.97,Expense
+2021-07-25,Subway - 6-inch sandwich,Food & Drink,292.98,Expense
+2020-05-11,LabCorp - Lab tests,Health & Fitness,154.94,Expense
+2021-11-05,AMC Theaters - Movie tickets,Entertainment,131.55,Expense
+2021-12-03,Real Estate Co - Monthly housing,Rent,1159.56,Expense
+2021-08-24,Whole Foods - Groceries,Food & Drink,461.85,Expense
+2020-06-06,Steam - Game download,Entertainment,241.75,Expense
+2021-09-14,Bank Fee - Monthly fee,Other,110.06,Expense
+2021-02-04,Zara - Fashion items,Shopping,102.29,Expense
+2020-04-21,Steam - Gaming purchase,Entertainment,195.31,Expense
+2020-11-07,Walmart - Household items,Shopping,340.69,Expense
+2020-06-30,Dunkin Donuts - Morning coffee,Food & Drink,305.65,Expense
+2020-01-28,Water Department - Water bill,Utilities,277.84,Expense
+2021-01-30,Walgreens - Medications,Health & Fitness,94.42,Expense
+2021-06-20,Best Buy - Laptop,Shopping,190.64,Expense
+2020-01-12,Gas Company - Natural gas charge,Utilities,147.78,Expense
+2020-04-23,Phone Company - Phone service,Utilities,169.56,Expense
+2020-03-11,Property Management - Monthly rent,Rent,1844.54,Expense
+2020-11-13,Real Estate Co - Monthly housing,Rent,1369.74,Expense
+2021-09-10,ATM Withdrawal - Cash,Other,109.46,Expense
+2021-12-02,ABC Company - Payroll,Salary,1029.77,Income
+2020-05-26,TechCorp Inc - Monthly salary,Salary,3419.39,Income
+2020-09-09,Bonds Interest - Investment earning,Investment,4516.96,Income
+2021-04-16,XYZ Corporation - Wages,Salary,3949.16,Income
+2020-10-21,ABC Company - Salary credit,Salary,4370.56,Income
+2020-10-31,Real Estate Co - Rent,Rent,1298.06,Expense
+2020-07-02,Bank Fee - Monthly fee,Other,198.49,Expense
+2021-11-05,Phone Company - Mobile bill,Utilities,148.39,Expense
+2020-02-14,Delta Airlines - Domestic flight,Travel,884.9,Expense
+2021-07-04,LabCorp - Lab tests,Health & Fitness,212.43,Expense
+2020-08-10,ABC Company - Salary credit,Salary,1484.92,Income
+2021-01-12,H&M - Clothing,Shopping,257.15,Expense
+2020-11-29,Landlord Payment - Rent payment,Rent,1103.32,Expense
+2021-06-02,Pizza Hut - Large pizza,Food & Drink,45.87,Expense
+2021-12-12,ABC Company - Monthly income,Salary,3983.83,Income
+2020-07-18,Property Management - Monthly rent,Rent,1100.73,Expense
+2021-12-27,Gas Company - Monthly gas,Utilities,237.17,Expense
+2021-05-11,TechCorp Inc - Salary deposit,Salary,3193.71,Income
+2020-09-05,TechCorp Inc - Monthly salary,Salary,4281.71,Income
+2020-06-14,Electric Company - Power bill,Utilities,75.13,Expense
+2020-10-28,Zara - Fashion items,Shopping,92.54,Expense
+2021-11-18,Chipotle - Quesadilla,Food & Drink,85.21,Expense
+2021-01-01,Water Department - Utility payment,Utilities,58.61,Expense
+2021-11-22,Mutual Fund - Investment income,Investment,3786.97,Income
+2021-10-12,Stock Dividend - Stock earnings,Investment,3761.39,Income
+2021-03-30,Whole Foods - Groceries,Food & Drink,33.85,Expense
+2021-01-21,United Airlines - Round trip ticket,Travel,910.58,Expense
+2020-07-23,Amazon - Household items,Shopping,23.69,Expense
+2020-01-15,Disney+ - Streaming subscription,Entertainment,207.19,Expense
+2020-03-05,Lyft - Evening ride,Travel,184.53,Expense
+2020-06-20,Pizza Hut - Large pizza,Food & Drink,409.66,Expense
+2020-11-26,Mutual Fund - Returns,Investment,1828.48,Income
+2021-07-08,Landlord Payment - Rent payment,Rent,1078.89,Expense
+2020-04-18,AMC Theaters - Movie tickets,Entertainment,14.35,Expense
+2021-10-31,Netflix - Streaming service,Entertainment,71.7,Expense
+2020-08-13,IKEA - Kitchen items,Shopping,328.47,Expense
+2021-01-12,Starbucks - Morning coffee,Food & Drink,211.44,Expense
+2021-09-05,TechCorp Inc - Paycheck,Salary,3144.73,Income
+2021-08-05,Gas Company - Gas bill,Utilities,199.97,Expense
+2021-10-08,Real Estate Co - Monthly housing,Rent,959.52,Expense
+2020-06-28,Disney+ - Entertainment service,Entertainment,29.58,Expense
+2020-01-19,Bank Fee - Monthly fee,Other,260.4,Expense
+2020-08-26,Stock Dividend - Dividend payment,Investment,1084.85,Income
+2020-05-07,Walgreens - Prescription refill,Health & Fitness,134.26,Expense
+2020-09-06,Gift Card - Gift purchase,Other,77.4,Expense
+2021-05-25,Walgreens - Medications,Health & Fitness,118.97,Expense
+2021-10-19,McDonald's - Burger and fries,Food & Drink,372.24,Expense
+2020-12-02,Gas Company - Natural gas charge,Utilities,210.9,Expense
+2020-02-10,Cryptocurrency - Trading profit,Investment,4250.84,Income
+2020-01-25,Airbnb - Weekend getaway,Travel,257.4,Expense
+2021-07-06,Chipotle - Tacos,Food & Drink,402.71,Expense
+2021-12-13,Shell Gas - Fuel,Travel,199.87,Expense
+2021-10-06,Starbucks - Cappuccino,Food & Drink,44.29,Expense
+2020-07-16,Chipotle - Tacos,Food & Drink,469.75,Expense
+2020-05-08,Walmart - Clothing,Shopping,125.79,Expense
+2020-03-21,Real Estate Co - Lease payment,Rent,1173.76,Expense
+2020-07-21,Shell Gas - Gas fill-up,Travel,613.73,Expense
+2020-11-06,Dr Smith Clinic - Medical consultation,Health & Fitness,290.64,Expense
+2020-07-25,24 Hour Fitness - Workout membership,Health & Fitness,285.79,Expense
+2021-01-03,Landlord Payment - Rent payment,Rent,1364.86,Expense
+2021-03-08,Cryptocurrency - Crypto gains,Investment,4278.42,Income
+2021-05-08,Dunkin Donuts - Breakfast sandwich,Food & Drink,219.42,Expense
+2020-03-26,Dr Smith Clinic - Check-up,Health & Fitness,54.31,Expense
+2020-06-28,24 Hour Fitness - Gym fee,Health & Fitness,98.7,Expense
+2020-10-17,Real Estate Co - Monthly housing,Rent,1377.01,Expense
+2020-12-07,Internet Provider - Internet bill,Utilities,88.68,Expense
+2020-07-13,Starbucks - Latte and sandwich,Food & Drink,250.81,Expense
+2021-03-01,Real Estate Co - Lease payment,Rent,1260.84,Expense
+2020-11-11,Gift Card - Present,Other,443.65,Expense
+2020-05-07,Real Estate Co - Rent,Rent,1033.07,Expense
+2021-03-22,LabCorp - Blood work,Health & Fitness,157.79,Expense
+2021-05-15,PlayStation - Game purchase,Entertainment,198.76,Expense
+2021-03-10,United Airlines - Round trip ticket,Travel,53.82,Expense
+2021-01-05,Chipotle - Tacos,Food & Drink,138.05,Expense
+2021-04-11,Gas Company - Gas bill,Utilities,200.54,Expense
+2021-11-09,Electric Company - Electricity bill,Utilities,242.74,Expense
+2021-10-21,Landlord Payment - Rental fee,Rent,1503.39,Expense
+2020-03-23,Mutual Fund - Investment income,Investment,1663.29,Income
+2021-03-13,LabCorp - Blood work,Health & Fitness,155.19,Expense
+2021-06-29,Real Estate Co - Lease payment,Rent,1680.72,Expense
+2020-04-01,IKEA - Kitchen items,Shopping,408.97,Expense
+2020-10-02,Shell Gas - Fuel,Travel,26.29,Expense

@@ -1,0 +1,13 @@
+venv/
+mlop/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+mlruns/
+mlflow/
+.dvc/
+#/data/
+#/models/
+/logs/
+.pytest_cache/

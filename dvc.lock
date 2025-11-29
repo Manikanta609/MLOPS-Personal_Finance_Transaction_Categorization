@@ -1,0 +1,38 @@
+schema: '2.0'
+stages:
+  generate_data:
+    cmd: mlop\Scripts\python.exe src/data/generate_natural_data.py
+    deps:
+    - path: src/data/generate_natural_data.py
+      hash: md5
+      md5: 949210c1e003f05385db2b0120417da3
+      size: 6710
+    outs:
+    - path: data/processed/Personal_Finance_Dataset_Natural.csv
+      hash: md5
+      md5: f58d533e2774df1f8c692cc1f283db6c
+      size: 109107
+  train:
+    cmd: mlop\Scripts\python.exe src/models/train_natural.py
+    deps:
+    - path: configs/config.yaml
+      hash: md5
+      md5: e58d8915becbe6f7eb26d378a9096d85
+      size: 699
+    - path: data/processed/Personal_Finance_Dataset_Natural.csv
+      hash: md5
+      md5: f58d533e2774df1f8c692cc1f283db6c
+      size: 109107
+    - path: src/models/train_natural.py
+      hash: md5
+      md5: 7dc7cf74a0832dc74c0a8e98d269edcd
+      size: 6875
+    outs:
+    - path: models/label_encoder_natural.joblib
+      hash: md5
+      md5: a3f10aa3dd5166de37955b6bb5255429
+      size: 671
+    - path: models/model_natural.joblib
+      hash: md5
+      md5: 287c8c37faf95fe5b3963878c1a5f716
+      size: 577183
